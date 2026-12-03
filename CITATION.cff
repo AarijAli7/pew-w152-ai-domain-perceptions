@@ -18,6 +18,8 @@ authors:
     given-names: Midhah
     affiliation: "Department of International Relations, National Defence University, Islamabad, Pakistan"
 license: MIT
+doi: 10.5281/zenodo.24771390
+repository-code: "https://github.com/AarijAli7/pew-w152-ai-domain-perceptions"
 keywords:
   - artificial intelligence
   - public opinion

@@ -1,5 +1,7 @@
 # Public Perceptions of AI Across Professional Domains Among U.S. Adults
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24771390.svg)](https://doi.org/10.5281/zenodo.24771390)
+
 Analysis code and outputs for a secondary analysis of the Pew Research Center American Trends Panel (ATP) Wave 152 (fieldwork 12–18 August 2024, N = 5,410).
 
 The study compares perceptions of AI in three domains — Health/Medicine, News/Journalism and Arts/Creative work — across three outcomes: human–AI capability, anticipated future impact and anticipated employment impact (9 outcomes in total). It uses survey-weighted descriptives, Friedman/Wilcoxon tests with Holm adjustment, and survey-weighted multinomial logistic regression with 11 covariates.
