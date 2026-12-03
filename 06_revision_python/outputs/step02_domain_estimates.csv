@@ -1,0 +1,19 @@
+Outcome_family,Indicator,Domain,Item,Variable,Asked_of,N_asked_unweighted,n_indicator_unweighted,Weighted_pct,CI95_lower,CI95_upper
+Human-AI comparative performance,AI better (%),Health/Medicine,Medical diagnosis,HUMANVAI_a_W152,Form 1+Form 2,5410,1521,26.3,24.95,27.62
+Human-AI comparative performance,AI better (%),News/Journalism,News-story writing,HUMANVAI_b_W152,Form 1+Form 2,5410,1084,18.94,17.77,20.16
+Human-AI comparative performance,AI better (%),Arts/Creative,Song writing,HUMANVAI_d_W152,Form 1+Form 2,5410,784,14.0,12.93,15.1
+Human-AI comparative performance,AI worse (%),Health/Medicine,Medical diagnosis,HUMANVAI_a_W152,Form 1+Form 2,5410,1722,32.58,31.14,34.0
+Human-AI comparative performance,AI worse (%),News/Journalism,News-story writing,HUMANVAI_b_W152,Form 1+Form 2,5410,2201,40.66,39.14,42.16
+Human-AI comparative performance,AI worse (%),Arts/Creative,Song writing,HUMANVAI_d_W152,Form 1+Form 2,5410,2370,43.22,41.69,44.78
+Anticipated future impact,Positive impact (%),Health/Medicine,Medical care,AIFUTRIMPCT_a_W152,Form 1,2701,1286,43.71,41.51,45.88
+Anticipated future impact,Positive impact (%),News/Journalism,News people get,AIFUTRIMPCT_j_W152,Form 2,2709,288,10.47,9.12,11.87
+Anticipated future impact,Positive impact (%),Arts/Creative,Arts and entertainment,AIFUTRIMPCT_f_W152,Form 2,2709,574,19.86,18.16,21.65
+Anticipated future impact,Negative impact (%),Health/Medicine,Medical care,AIFUTRIMPCT_a_W152,Form 1,2701,464,18.58,16.87,20.36
+Anticipated future impact,Negative impact (%),News/Journalism,News people get,AIFUTRIMPCT_j_W152,Form 2,2709,1394,50.8,48.62,53.06
+Anticipated future impact,Negative impact (%),Arts/Creative,Arts and entertainment,AIFUTRIMPCT_f_W152,Form 2,2709,1058,39.07,36.92,41.25
+Anticipated employment impact,Fewer jobs (%),Health/Medicine,Medical doctors,AIJOBIMPCT_e_W152,Form 1,2701,728,27.88,25.89,29.94
+Anticipated employment impact,Fewer jobs (%),News/Journalism,Journalists,AIJOBIMPCT_g_W152,Form 2,2709,1659,59.05,56.81,61.2
+Anticipated employment impact,Fewer jobs (%),Arts/Creative,Musicians,AIJOBIMPCT_i_W152,Form 2,2709,1271,45.15,42.97,47.37
+Anticipated employment impact,More jobs (%),Health/Medicine,Medical doctors,AIJOBIMPCT_e_W152,Form 1,2701,203,7.39,6.2,8.59
+Anticipated employment impact,More jobs (%),News/Journalism,Journalists,AIJOBIMPCT_g_W152,Form 2,2709,105,4.74,3.73,5.85
+Anticipated employment impact,More jobs (%),Arts/Creative,Musicians,AIJOBIMPCT_i_W152,Form 2,2709,107,4.61,3.63,5.68

@@ -1,0 +1,10 @@
+Model,Outcome_family,Domain,Item,Asked_of,N_asked,Excl_not_sure_or_refused_outcome,Excl_covariates_any,N_analytic,Pct_of_asked_retained,Kish_effective_N,N_parameters,Smallest_outcome_category,Smallest_outcome_category_n,Min_cell_outcome_x_covariate,N_cells_lt_10,N_cells_total,Wald_chi2_robust,Wald_df,Wald_p,B1_max_abs_SMD,B2_max_abs_SMD
+Model 01,Human-AI comparative performance,Health/Medicine,Medical diagnosis,Form 1+Form 2,5410,1329,438,3643,67.3,2774.5,60,About the same,747,16,0,120,347.69398047805294,58,6.538212828013363e-43,0.389,0.457
+Model 02,Human-AI comparative performance,News/Journalism,News-story writing,Form 1+Form 2,5410,1025,478,3907,72.2,2962.1,60,AI better,974,17,0,120,359.82682649782316,58,3.93717392399443e-45,0.5,0.524
+Model 03,Human-AI comparative performance,Arts/Creative,Song writing,Form 1+Form 2,5410,1233,449,3728,68.9,2831.6,60,AI better,702,14,0,120,271.6371312761797,58,2.2527123789102725e-29,0.457,0.408
+Model 04,Anticipated future impact,Health/Medicine,Medical care,Form 1,2701,408,254,2039,75.5,1530.9,120,Very negative,176,4,11,200,505.49882453189065,116,4.87834606881164e-50,0.541,0.584
+Model 05,Anticipated future impact,News/Journalism,News people get,Form 2,2709,385,264,2060,76.0,1565.2,120,Very positive,51,1,19,200,536.1846592558343,116,2.9971636205251375e-55,0.634,0.42
+Model 06,Anticipated future impact,Arts/Creative,Arts and entertainment,Form 2,2709,405,260,2044,75.5,1546.3,120,Very positive,133,2,5,200,527.4966337429387,116,9.137059622055563e-54,0.686,0.509
+Model 07,Anticipated employment impact,Health/Medicine,Medical doctors,Form 1,2701,510,234,1957,72.5,1485.9,60,More jobs,189,6,2,120,272.6266266934742,58,1.519341266926007e-29,0.404,0.505
+Model 08,Anticipated employment impact,News/Journalism,Journalists,Form 2,2709,501,237,1971,72.8,1498.9,60,More jobs,89,2,7,120,215.2006083184065,58,6.389457019336576e-20,0.54,0.438
+Model 09,Anticipated employment impact,Arts/Creative,Musicians,Form 2,2709,525,228,1956,72.2,1490.8,60,More jobs,95,5,4,120,166.5002943287496,58,2.0222855911111855e-12,0.511,0.403

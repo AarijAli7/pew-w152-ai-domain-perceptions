@@ -1,0 +1,4 @@
+Group,N,Weight_sum,Weight_min,Weight_p01,Weight_median,Weight_p99,Weight_max,Weight_CV,Kish_deff,Effective_N,MOE_SRS_pp,MOE_with_deff_pp
+Full sample,5410,5410.0,0.1353,0.1366,0.9075,3.7368,3.7379,0.5956,1.3548,3993.4,1.33,1.55
+Form 1,2701,2701.759,0.1353,0.1353,0.9097,3.7368,3.7379,0.5985,1.3582,1988.6,1.89,2.2
+Form 2,2709,2708.241,0.1353,0.159,0.9044,3.7357,3.7368,0.5927,1.3513,2004.8,1.88,2.19

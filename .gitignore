@@ -2,6 +2,13 @@
 01_data/*
 !01_data/README.md
 
+# Online Resources built by 06_revision_python/code/step06_online_resources.py (submitted with the article)
+06_revision_python/manuscript/
+
+# Python
+__pycache__/
+*.pyc
+
 # MATLAB
 *.asv
 *.mat

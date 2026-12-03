@@ -1,0 +1,30 @@
+STEP 01 - SURVEY DESIGN CHECK: DECISION RECORD
+Data: Pew Research Center ATP Wave 152 public file (N = 5,410; 106 variables)
+
+FINDINGS
+- Weight variables in the public file: 1 (WEIGHT_W152, the final wave weight).
+- Replicate weights: none.
+- Strata / PSU / cluster identifiers: none.
+- FORM_W152 is a random split-form assignment ("randomly assign panelists to one of two forms ...
+  and weight within form"); it is not a sampling stratum.
+- F_CREGION and F_METRO are weighting benchmark dimensions, not sampling strata or PSUs.
+- Pew methodology: multi-stage weighting (base weight for recruitment probability, calibration for
+  recruitment nonresponse and attrition, wave-level calibration, trimming at about the 1st/99th
+  percentiles). Pew reports a full-sample margin of sampling error of +/-1.6 percentage points.
+- Kish design effect from the weights (full sample): 1.3548
+  (effective N = 3993.4; MOE at p = .5: SRS 1.33 pp, with Kish deff 1.55 pp,
+  Pew-reported 1.6 pp).
+
+DECISION
+The public file provides only the final person weight. Replicate-weight and Taylor-linearisation
+(strata/PSU) variance estimation are therefore not possible. The revision uses:
+  - Weighted estimates and percentage-point differences with respondent-level bootstrap 95%
+    percentile CIs (5,000 resamples), resampling whole respondents so that paired items stay together.
+  - Survey-weighted multinomial regression with robust (sandwich) standard errors.
+
+WORDING FOR THE MANUSCRIPT (to be finalised after the analyses)
+"The public release provides final survey weights but not replicate weights or strata/PSU
+identifiers. Weighted estimates are therefore reported with respondent-level bootstrap 95%
+percentile CIs, which account for within-respondent dependence across paired items, and
+regression standard errors are robust (sandwich) estimates. Neither constitutes full design-based
+variance estimation."

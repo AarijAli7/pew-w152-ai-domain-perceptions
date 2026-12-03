@@ -1,0 +1,262 @@
+Model,Predictor,Binary_logit_betas_by_threshold,Wald_chi2,df,p,Free_initially
+Model 01,Age: 30-49 vs 18-29,0.10; 0.09,0.0015887434411673898,1,0.9682055027638289,False
+Model 01,Age: 50-64 vs 18-29,0.35; 0.30,0.13674159925382265,1,0.7115420345867585,False
+Model 01,Age: 65+ vs 18-29,0.81; 0.61,2.474258227036477,1,0.11572402735003577,False
+Model 01,Gender: Woman vs Man,-0.65; -0.58,1.0912299531361946,1,0.2961988516403895,False
+Model 01,Education: Some college vs High school or less,-0.10; -0.08,0.03417707131880648,1,0.8533306743156983,False
+Model 01,Education: College graduate+ vs High school or less,-0.09; 0.04,1.6457704762881147,1,0.19953557085202023,False
+Model 01,Income: Middle vs Lower,0.10; -0.09,4.395296325949675,1,0.03603819646394082,True
+Model 01,Income: Upper vs Lower,0.17; -0.07,4.561109310646048,1,0.03270588285676227,True
+Model 01,Race: Black non-Hispanic vs White non-Hispanic,0.01; -0.14,1.2404229582430784,1,0.2653895550283601,False
+Model 01,Race: Hispanic vs White non-Hispanic,0.20; 0.21,0.015298551522516291,1,0.9015628568770493,False
+Model 01,Race: Other vs White non-Hispanic,-0.41; -0.08,5.912606627232091,1,0.01503291190978244,True
+Model 01,Race: Asian non-Hispanic vs White non-Hispanic,0.18; 0.30,0.8152632855622721,1,0.36656871983146333,False
+Model 01,Ideology: Very conservative vs Moderate,-0.14; 0.06,2.0138971450009793,1,0.1558644889325693,False
+Model 01,Ideology: Conservative vs Moderate,0.07; 0.13,0.4210075386014073,1,0.5164347297997105,False
+Model 01,Ideology: Liberal vs Moderate,0.13; 0.07,0.3092558900392715,1,0.5781371602464658,False
+Model 01,Ideology: Very liberal vs Moderate,-0.15; -0.10,0.12646388454012755,1,0.7221269538086279,False
+Model 01,Party: Democrat/Lean Democrat vs Republican/Lean Republican,0.04; 0.06,0.035201105396943225,1,0.8511748791261927,False
+Model 01,AI awareness: A little vs Nothing at all,0.02; 0.14,0.24319147617388012,1,0.6219105054114151,False
+Model 01,AI awareness: A lot vs Nothing at all,0.05; 0.27,0.7419355060672705,1,0.38904157109725024,False
+Model 01,Concern: More excited than concerned vs Equal,0.35; 0.34,0.008079615653119243,1,0.9283772643018396,False
+Model 01,Concern: More concerned than excited vs Equal,-0.86; -0.63,8.451945220516583,1,0.003646532108552335,True
+Model 01,AI interaction: Several times/week vs Less often,0.30; 0.33,0.06741048253824436,1,0.7951451139864681,False
+Model 01,AI interaction: About once/day vs Less often,0.48; 0.25,3.7249614850992847,1,0.05360486413923452,False
+Model 01,AI interaction: Several times/day vs Less often,0.36; 0.39,0.0917739961280466,1,0.7619338859175888,False
+Model 01,AI interaction: Almost constantly vs Less often,0.47; 0.19,2.330560304095609,1,0.12685620883161028,False
+Model 01,AI control: Not too much vs None,0.14; -0.01,2.650965946293449,1,0.10348699547590404,False
+Model 01,AI control: Some vs None,0.25; -0.05,7.759922105303346,1,0.005341826424738187,True
+Model 01,AI control: Quite a bit vs None,-0.17; -0.42,2.5662800273490562,1,0.10916416615858524,False
+Model 01,AI control: A great deal vs None,-0.19; -0.04,1.016034912108007,1,0.31346138903056486,False
+Model 02,Age: 30-49 vs 18-29,0.22; 0.20,0.03886841136554848,1,0.8437095835465922,False
+Model 02,Age: 50-64 vs 18-29,0.38; 0.19,2.138939626425931,1,0.1436011197746945,False
+Model 02,Age: 65+ vs 18-29,0.42; 0.09,5.387110092441303,1,0.020286040554668216,True
+Model 02,Gender: Woman vs Man,0.13; 0.06,0.7597372920860449,1,0.3834107489166838,False
+Model 02,Education: Some college vs High school or less,-0.08; 0.04,1.1979926497599227,1,0.2737232523389069,False
+Model 02,Education: College graduate+ vs High school or less,-0.16; -0.25,0.6158542149768007,1,0.43259207078443984,False
+Model 02,Income: Middle vs Lower,-0.10; -0.12,0.018202004286653025,1,0.8926792348203075,False
+Model 02,Income: Upper vs Lower,-0.11; -0.22,0.7110389818318208,1,0.399099110753643,False
+Model 02,Race: Black non-Hispanic vs White non-Hispanic,0.49; 0.43,0.20643553874294826,1,0.6495756538434148,False
+Model 02,Race: Hispanic vs White non-Hispanic,0.53; 0.53,4.638223018758201e-05,1,0.99456608904136,False
+Model 02,Race: Other vs White non-Hispanic,-0.07; 0.07,0.4887319113378394,1,0.4844935156647293,False
+Model 02,Race: Asian non-Hispanic vs White non-Hispanic,0.49; 0.72,2.474033706496456,1,0.11574055455888037,False
+Model 02,Ideology: Very conservative vs Moderate,-0.31; -0.24,0.201638567133168,1,0.6534014800376632,False
+Model 02,Ideology: Conservative vs Moderate,-0.01; -0.03,0.04127981429333801,1,0.8389987646797067,False
+Model 02,Ideology: Liberal vs Moderate,-0.33; -0.09,3.981490659249325,1,0.04600283474085705,True
+Model 02,Ideology: Very liberal vs Moderate,-1.05; -0.70,4.038386604980698,1,0.04447632319331753,True
+Model 02,Party: Democrat/Lean Democrat vs Republican/Lean Republican,-0.26; -0.39,1.2979175130152878,1,0.25459396443656346,False
+Model 02,AI awareness: A little vs Nothing at all,-0.19; 0.23,1.9622071121425786,1,0.16127746838228055,False
+Model 02,AI awareness: A lot vs Nothing at all,-0.35; 0.24,3.9401322231617515,1,0.047147071614545365,True
+Model 02,Concern: More excited than concerned vs Equal,0.58; 0.52,0.1836049312701723,1,0.6682933498114241,False
+Model 02,Concern: More concerned than excited vs Equal,-0.71; -0.56,2.4968805027932484,1,0.11407204962693973,False
+Model 02,AI interaction: Several times/week vs Less often,0.14; -0.02,1.65488928508151,1,0.19829477749460583,False
+Model 02,AI interaction: About once/day vs Less often,0.07; 0.16,0.5867186626595781,1,0.44369080402780436,False
+Model 02,AI interaction: Several times/day vs Less often,0.11; 0.11,0.0030735775437866304,1,0.9557880447932997,False
+Model 02,AI interaction: Almost constantly vs Less often,0.20; 0.22,0.006108880266795985,1,0.9377013160169189,False
+Model 02,AI control: Not too much vs None,0.23; 0.17,0.2551944160168289,1,0.6134410469932052,False
+Model 02,AI control: Some vs None,0.53; 0.26,3.7207922364255452,1,0.05373886766600825,False
+Model 02,AI control: Quite a bit vs None,0.54; 0.40,0.6450775234911841,1,0.42187811080069526,False
+Model 02,AI control: A great deal vs None,0.30; 0.23,0.09163052987882661,1,0.762114419053247,False
+Model 03,Age: 30-49 vs 18-29,0.22; 0.38,1.2970606990764597,1,0.25475081950756145,False
+Model 03,Age: 50-64 vs 18-29,0.46; 0.51,0.09219086182687046,1,0.7614101885918199,False
+Model 03,Age: 65+ vs 18-29,0.71; 0.62,0.25409131193754786,1,0.61420887881944,False
+Model 03,Gender: Woman vs Man,0.24; 0.17,0.6358470693755011,1,0.4252186466517528,False
+Model 03,Education: Some college vs High school or less,-0.22; -0.17,0.16631652495373844,1,0.6834063940176806,False
+Model 03,Education: College graduate+ vs High school or less,-0.40; -0.50,0.6520327665483054,1,0.41938684872408294,False
+Model 03,Income: Middle vs Lower,-0.03; -0.11,0.5515428109272116,1,0.457687986808591,False
+Model 03,Income: Upper vs Lower,-0.06; -0.10,0.0871470384020359,1,0.7678359288822212,False
+Model 03,Race: Black non-Hispanic vs White non-Hispanic,0.56; 0.60,0.06682649197324088,1,0.7960147175231032,False
+Model 03,Race: Hispanic vs White non-Hispanic,0.45; 0.58,0.9345921306404613,1,0.33367249885383543,False
+Model 03,Race: Other vs White non-Hispanic,-0.43; -0.15,1.4462607392191318,1,0.22912889749490398,False
+Model 03,Race: Asian non-Hispanic vs White non-Hispanic,0.43; 0.76,4.627644667135319,1,0.0314607246244784,True
+Model 03,Ideology: Very conservative vs Moderate,-0.10; -0.12,0.02113847162904698,1,0.8844023635770476,False
+Model 03,Ideology: Conservative vs Moderate,0.04; -0.06,0.6227134503175004,1,0.4300407346023636,False
+Model 03,Ideology: Liberal vs Moderate,-0.38; -0.29,0.4650210378551176,1,0.49528668599049075,False
+Model 03,Ideology: Very liberal vs Moderate,-0.85; -0.89,0.023225265929433716,1,0.8788727354961355,False
+Model 03,Party: Democrat/Lean Democrat vs Republican/Lean Republican,-0.14; -0.28,1.4813585958163535,1,0.22356207831536748,False
+Model 03,AI awareness: A little vs Nothing at all,-0.36; 0.40,4.246937435941554,1,0.03932117981340365,True
+Model 03,AI awareness: A lot vs Nothing at all,-0.53; 0.30,4.921831472236468,1,0.02651939006522635,True
+Model 03,Concern: More excited than concerned vs Equal,0.26; 0.38,0.7334390380333761,1,0.39177072863197404,False
+Model 03,Concern: More concerned than excited vs Equal,-0.39; -0.24,2.0886674928024167,1,0.14839545490079262,False
+Model 03,AI interaction: Several times/week vs Less often,-0.17; -0.07,0.5789068984117213,1,0.44674110107968523,False
+Model 03,AI interaction: About once/day vs Less often,0.20; 0.24,0.08007525132510224,1,0.7771954584532134,False
+Model 03,AI interaction: Several times/day vs Less often,-0.29; -0.09,2.712481370712866,1,0.09956601018162826,False
+Model 03,AI interaction: Almost constantly vs Less often,0.06; 0.19,0.4017909750839318,1,0.526165769337388,False
+Model 03,AI control: Not too much vs None,0.10; 0.08,0.032863854200247164,1,0.8561447386936272,False
+Model 03,AI control: Some vs None,0.27; 0.04,2.5248053912996173,1,0.11206860595048225,False
+Model 03,AI control: Quite a bit vs None,0.33; 0.26,0.14121964129290973,1,0.7070715218301993,False
+Model 03,AI control: A great deal vs None,0.15; 0.40,1.3627114367215416,1,0.24306811818333643,False
+Model 04,Age: 30-49 vs 18-29,0.41; 0.39; 0.22; -0.32,8.221034768632261,3,0.04165777403255055,True
+Model 04,Age: 50-64 vs 18-29,0.75; 0.72; 0.47; 0.31,2.106609633897005,3,0.5505767471956176,False
+Model 04,Age: 65+ vs 18-29,0.97; 0.82; 0.78; 0.46,2.261944360128966,3,0.5198505330742644,False
+Model 04,Gender: Woman vs Man,-0.39; -0.49; -0.56; -0.54,0.6791386540187645,3,0.8780994304124424,False
+Model 04,Education: Some college vs High school or less,-0.07; -0.02; 0.05; -0.01,0.35459138174772087,3,0.9494545140801646,False
+Model 04,Education: College graduate+ vs High school or less,0.54; 0.18; 0.21; -0.21,7.877483703599677,3,0.04861278499867321,True
+Model 04,Income: Middle vs Lower,0.01; 0.11; 0.23; -0.25,7.390772124992797,3,0.06043241131828111,False
+Model 04,Income: Upper vs Lower,0.31; 0.17; 0.30; 0.02,2.368321814381979,3,0.4995587463822123,False
+Model 04,Race: Black non-Hispanic vs White non-Hispanic,0.51; -0.01; -0.13; -0.19,3.2525396352410536,3,0.3543030558420895,False
+Model 04,Race: Hispanic vs White non-Hispanic,-0.00; -0.11; -0.10; -0.24,0.7230545618894304,3,0.8677683498465418,False
+Model 04,Race: Other vs White non-Hispanic,-0.83; -0.68; -0.20; -0.58,4.416896423220192,3,0.21982380089125958,False
+Model 04,Race: Asian non-Hispanic vs White non-Hispanic,0.34; -0.01; 0.47; -0.03,8.05335015324247,3,0.04492189089424855,True
+Model 04,Ideology: Very conservative vs Moderate,-0.56; -0.34; -0.19; 0.15,3.399799075406025,3,0.33399225118158216,False
+Model 04,Ideology: Conservative vs Moderate,0.05; -0.07; -0.10; -0.12,0.3591001294175809,3,0.9485556023504211,False
+Model 04,Ideology: Liberal vs Moderate,0.43; 0.33; 0.01; 0.15,2.6798767864012936,3,0.4436578627845199,False
+Model 04,Ideology: Very liberal vs Moderate,-0.16; -0.29; -0.03; -0.06,1.6488085293616326,3,0.648374138292672,False
+Model 04,Party: Democrat/Lean Democrat vs Republican/Lean Republican,0.20; 0.26; 0.21; 0.20,0.11883764803919261,3,0.9894847553703249,False
+Model 04,AI awareness: A little vs Nothing at all,0.10; 0.05; 0.30; 0.12,0.44183815342204846,3,0.9314703453525917,False
+Model 04,AI awareness: A lot vs Nothing at all,-0.25; 0.12; 0.40; 0.85,2.113777053125119,3,0.5491306040110424,False
+Model 04,Concern: More excited than concerned vs Equal,-0.13; 0.39; 1.02; 1.10,5.058580670535004,3,0.16755749459342617,False
+Model 04,Concern: More concerned than excited vs Equal,-1.75; -1.31; -0.83; -1.11,15.01623606796623,3,0.0018028265604133663,True
+Model 04,AI interaction: Several times/week vs Less often,1.19; 0.30; 0.15; 0.14,11.039670070273276,3,0.011513287171617837,True
+Model 04,AI interaction: About once/day vs Less often,0.84; 0.71; 0.19; 0.22,5.686023628461281,3,0.12792614993968923,False
+Model 04,AI interaction: Several times/day vs Less often,0.59; 0.47; 0.34; 0.53,1.953155596332043,3,0.5821861371776045,False
+Model 04,AI interaction: Almost constantly vs Less often,0.65; 0.62; 0.79; 0.96,0.6934532783625238,3,0.8747427134268815,False
+Model 04,AI control: Not too much vs None,0.45; 0.05; -0.02; -0.51,13.126594652815655,3,0.004370683702935856,True
+Model 04,AI control: Some vs None,0.97; 0.26; 0.09; -0.49,19.603650867246827,3,0.00020506609744619259,True
+Model 04,AI control: Quite a bit vs None,1.41; 0.39; -0.14; -0.32,10.509015147335813,3,0.01469986674613869,True
+Model 04,AI control: A great deal vs None,1.22; 1.16; -0.08; 0.28,7.264183993573339,3,0.06393742751638502,False
+Model 05,Age: 30-49 vs 18-29,0.23; 0.35; -0.03; 0.33,3.304669443109562,3,0.3469932737825287,False
+Model 05,Age: 50-64 vs 18-29,0.45; 0.45; 0.22; 0.36,0.8803993418537095,3,0.8301551363436137,False
+Model 05,Age: 65+ vs 18-29,0.46; 0.68; 0.06; 0.22,5.61108308215141,3,0.13214353617286703,False
+Model 05,Gender: Woman vs Man,0.24; 0.05; -0.24; 0.04,6.682748854543116,3,0.08272735643644176,False
+Model 05,Education: Some college vs High school or less,0.08; -0.09; -0.24; -0.78,3.693470896010573,3,0.2965227780829472,False
+Model 05,Education: College graduate+ vs High school or less,0.06; -0.12; -0.64; -1.00,9.369155110781357,3,0.02476485394901421,True
+Model 05,Income: Middle vs Lower,-0.18; -0.15; -0.08; 0.31,1.1977732600220827,3,0.7535384253052514,False
+Model 05,Income: Upper vs Lower,-0.38; -0.22; 0.03; -0.90,3.933427032815415,3,0.2687431207148873,False
+Model 05,Race: Black non-Hispanic vs White non-Hispanic,0.10; 0.63; 0.65; 1.87,13.89414099786259,3,0.0030528439832996426,True
+Model 05,Race: Hispanic vs White non-Hispanic,0.27; 0.71; 0.48; 0.65,6.154639677855834,3,0.10432432084244775,False
+Model 05,Race: Other vs White non-Hispanic,-0.20; 0.11; -0.05; 0.88,3.6150135167550825,3,0.30614874655541174,False
+Model 05,Race: Asian non-Hispanic vs White non-Hispanic,0.57; 0.43; 0.55; 0.55,0.46033038019457145,3,0.9275161010606164,False
+Model 05,Ideology: Very conservative vs Moderate,-0.72; -0.78; 0.01; -0.17,8.663044908080966,3,0.034123140860295,True
+Model 05,Ideology: Conservative vs Moderate,0.02; -0.29; -0.51; -0.48,4.443370865893924,3,0.21739743894635727,False
+Model 05,Ideology: Liberal vs Moderate,0.02; -0.10; 0.25; 0.69,2.683094333608288,3,0.4431078845038783,False
+Model 05,Ideology: Very liberal vs Moderate,-0.72; -0.52; 0.31; -2.26,11.434910357456719,3,0.009592272627987173,True
+Model 05,Party: Democrat/Lean Democrat vs Republican/Lean Republican,0.08; -0.19; -0.35; -0.98,5.677124359752272,3,0.12842018847288275,False
+Model 05,AI awareness: A little vs Nothing at all,-0.20; -1.00; -0.23; 0.04,7.254572235838398,3,0.06421146436011581,False
+Model 05,AI awareness: A lot vs Nothing at all,-0.75; -1.41; -0.70; -0.02,5.054917554349432,3,0.16781969742617167,False
+Model 05,Concern: More excited than concerned vs Equal,0.85; 0.96; 1.33; 1.30,2.9621326840029774,3,0.39750049570659884,False
+Model 05,Concern: More concerned than excited vs Equal,-1.18; -1.14; -0.92; -1.09,1.6100117795778148,3,0.6571218524970652,False
+Model 05,AI interaction: Several times/week vs Less often,-0.01; -0.07; -0.36; -0.38,1.6718722745077752,3,0.6432052307766098,False
+Model 05,AI interaction: About once/day vs Less often,0.01; 0.22; 0.13; 0.19,1.4191798139668856,3,0.7010450991176393,False
+Model 05,AI interaction: Several times/day vs Less often,0.19; 0.04; 0.05; -0.26,1.3961609693071584,3,0.7064348676663172,False
+Model 05,AI interaction: Almost constantly vs Less often,-0.54; 0.09; 0.17; 0.63,8.830724123780147,3,0.031628255468594824,True
+Model 05,AI control: Not too much vs None,1.15; 0.55; 0.61; -0.15,16.364816095066075,3,0.0009544838105142425,True
+Model 05,AI control: Some vs None,1.38; 0.88; 0.85; -0.40,13.726522997096392,3,0.003302053897246123,True
+Model 05,AI control: Quite a bit vs None,1.81; 1.27; 1.16; 0.06,7.606727175107625,3,0.05487866547588688,False
+Model 05,AI control: A great deal vs None,1.14; 1.21; 0.84; 0.68,0.8477884157644098,3,0.8380057804805047,False
+Model 06,Age: 30-49 vs 18-29,0.49; 0.51; 0.11; 0.33,5.109324501647082,3,0.16396468333620148,False
+Model 06,Age: 50-64 vs 18-29,1.05; 0.92; 0.44; 0.05,8.112665637360264,3,0.04373973835832052,True
+Model 06,Age: 65+ vs 18-29,1.42; 1.05; 0.47; 0.05,12.531057727607607,3,0.005768698148222992,True
+Model 06,Gender: Woman vs Man,0.29; 0.04; -0.22; -0.12,9.073291332446463,3,0.02833214341438412,True
+Model 06,Education: Some college vs High school or less,-0.18; -0.23; -0.07; -0.14,0.9847112912782545,3,0.8049513042129347,False
+Model 06,Education: College graduate+ vs High school or less,-0.36; -0.35; -0.20; -0.22,0.759569590974394,3,0.8591109562750275,False
+Model 06,Income: Middle vs Lower,0.28; -0.12; 0.05; -0.17,7.62118456697026,3,0.05452511097784316,False
+Model 06,Income: Upper vs Lower,0.55; -0.06; -0.17; -1.25,18.005520906777885,3,0.00043869795012182084,True
+Model 06,Race: Black non-Hispanic vs White non-Hispanic,0.18; 0.47; 0.26; 0.57,3.447992629917887,3,0.3275702078259186,False
+Model 06,Race: Hispanic vs White non-Hispanic,0.16; 0.20; -0.04; 0.23,2.139185315844582,3,0.5440260733710889,False
+Model 06,Race: Other vs White non-Hispanic,-0.17; 0.40; -0.64; -1.44,10.822621588729545,3,0.012724732536083182,True
+Model 06,Race: Asian non-Hispanic vs White non-Hispanic,0.18; 0.45; 0.33; -0.03,2.198062688943509,3,0.5323300618781224,False
+Model 06,Ideology: Very conservative vs Moderate,-0.77; -0.40; -0.47; 0.38,10.225941299452115,3,0.01674003620462177,True
+Model 06,Ideology: Conservative vs Moderate,-0.27; -0.04; -0.13; -0.29,1.7923370904803042,3,0.6166038889512453,False
+Model 06,Ideology: Liberal vs Moderate,-0.14; -0.17; 0.12; 0.17,2.221316889464513,3,0.5277618228129441,False
+Model 06,Ideology: Very liberal vs Moderate,-1.25; -0.81; -0.30; -0.06,9.401091086625028,3,0.02440720229730225,True
+Model 06,Party: Democrat/Lean Democrat vs Republican/Lean Republican,-0.02; -0.15; -0.21; -0.10,0.8346780193991855,3,0.841155779743754,False
+Model 06,AI awareness: A little vs Nothing at all,0.62; 0.06; 0.06; -1.04,12.56196514445653,3,0.00568632274906231,True
+Model 06,AI awareness: A lot vs Nothing at all,-0.21; -0.40; -0.26; -0.97,4.089381678238148,3,0.2519728706021429,False
+Model 06,Concern: More excited than concerned vs Equal,1.19; 1.27; 1.00; 1.29,2.547809181032203,3,0.46671281867342895,False
+Model 06,Concern: More concerned than excited vs Equal,-1.39; -1.09; -0.90; -1.22,6.706395604917774,3,0.08186866570176893,False
+Model 06,AI interaction: Several times/week vs Less often,0.65; 0.28; 0.09; -0.18,5.360052465595204,3,0.1472527990384238,False
+Model 06,AI interaction: About once/day vs Less often,0.59; 0.10; 0.24; -0.11,5.395807597458413,3,0.14500500358740456,False
+Model 06,AI interaction: Several times/day vs Less often,0.30; 0.04; 0.32; -0.04,6.336955156659252,3,0.0963191937039975,False
+Model 06,AI interaction: Almost constantly vs Less often,-0.23; 0.08; 0.45; 0.64,4.793634758935907,3,0.18754709155513113,False
+Model 06,AI control: Not too much vs None,0.66; 0.32; -0.26; -0.70,18.044925392377742,3,0.0004305645001059518,True
+Model 06,AI control: Some vs None,0.70; 0.59; -0.07; -0.98,18.903914931322138,3,0.00028619461475147236,True
+Model 06,AI control: Quite a bit vs None,0.98; 0.67; 0.02; -0.66,11.893486462506909,3,0.007757081353129337,True
+Model 06,AI control: A great deal vs None,1.42; 0.87; 0.34; 0.35,4.699998522461809,3,0.19512969420164222,False
+Model 07,Age: 30-49 vs 18-29,-0.63; -0.22,1.766488947872236,1,0.18381719694018805,False
+Model 07,Age: 50-64 vs 18-29,-0.83; -0.11,4.168406571151936,1,0.041184515184057365,True
+Model 07,Age: 65+ vs 18-29,-0.24; 0.77,9.0242035710659,1,0.002664279840780717,True
+Model 07,Gender: Woman vs Man,-0.34; -0.32,0.013403338295432953,1,0.9078326179956588,False
+Model 07,Education: Some college vs High school or less,0.12; -0.30,2.6268964690241665,1,0.10506690346535927,False
+Model 07,Education: College graduate+ vs High school or less,0.38; -0.08,3.053672553377751,1,0.08055479538492726,False
+Model 07,Income: Middle vs Lower,0.39; -0.36,10.437979743683883,1,0.0012345022533161163,True
+Model 07,Income: Upper vs Lower,0.50; -0.40,8.996908757672413,1,0.0027043666259588296,True
+Model 07,Race: Black non-Hispanic vs White non-Hispanic,-0.02; 1.10,14.796750317715876,1,0.00011974166811009957,True
+Model 07,Race: Hispanic vs White non-Hispanic,-0.38; 0.39,7.043183256967354,1,0.00795674898627539,True
+Model 07,Race: Other vs White non-Hispanic,-0.02; 0.57,1.3991001468315758,1,0.23687429347926425,False
+Model 07,Race: Asian non-Hispanic vs White non-Hispanic,-0.12; -0.68,1.9068806094117619,1,0.16731017768116846,False
+Model 07,Ideology: Very conservative vs Moderate,-0.19; 0.28,1.4956388042978959,1,0.22134362441122207,False
+Model 07,Ideology: Conservative vs Moderate,-0.16; 0.09,0.7909565196967497,1,0.3738110516000209,False
+Model 07,Ideology: Liberal vs Moderate,0.29; -0.18,2.422749944484977,1,0.11958483908489421,False
+Model 07,Ideology: Very liberal vs Moderate,0.15; -0.48,2.248636566744531,1,0.13373218625412076,False
+Model 07,Party: Democrat/Lean Democrat vs Republican/Lean Republican,0.39; 0.30,0.12187656726263243,1,0.7270080463465464,False
+Model 07,AI awareness: A little vs Nothing at all,-0.04; -0.23,0.13639306816679617,1,0.7118934518147333,False
+Model 07,AI awareness: A lot vs Nothing at all,-0.18; -0.22,0.005957290664603014,1,0.9384775779255875,False
+Model 07,Concern: More excited than concerned vs Equal,0.15; 0.99,8.64994414174846,1,0.0032707138389474802,True
+Model 07,Concern: More concerned than excited vs Equal,-0.80; -0.54,1.1807600410043546,1,0.27720132063094305,False
+Model 07,AI interaction: Several times/week vs Less often,0.08; 0.03,0.03269415772240882,1,0.8565125859368646,False
+Model 07,AI interaction: About once/day vs Less often,0.45; -0.10,2.6121805391723507,1,0.10604585677462348,False
+Model 07,AI interaction: Several times/day vs Less often,0.27; -0.17,2.3439940575682225,1,0.12576672446531464,False
+Model 07,AI interaction: Almost constantly vs Less often,0.48; 0.23,0.32119527052802666,1,0.5708902150689878,False
+Model 07,AI control: Not too much vs None,0.27; 0.47,0.4410156913893437,1,0.5066326313747636,False
+Model 07,AI control: Some vs None,0.48; 0.80,1.005770237041828,1,0.3159182961266681,False
+Model 07,AI control: Quite a bit vs None,0.82; 0.96,0.12210803712629008,1,0.7267593049494554,False
+Model 07,AI control: A great deal vs None,0.95; 0.82,0.059909821864430446,1,0.806638527505245,False
+Model 08,Age: 30-49 vs 18-29,-0.32; -0.28,0.015252464186007082,1,0.9017104876648623,False
+Model 08,Age: 50-64 vs 18-29,-0.15; -0.17,0.002404367974195449,1,0.9608919174957347,False
+Model 08,Age: 65+ vs 18-29,0.15; -0.00,0.15450292774536703,1,0.6942688117431296,False
+Model 08,Gender: Woman vs Man,-0.26; -0.19,0.08127921590206147,1,0.7755712841723809,False
+Model 08,Education: Some college vs High school or less,-0.39; -0.78,1.7001079842576376,1,0.19227385573209949,False
+Model 08,Education: College graduate+ vs High school or less,-0.49; -1.14,4.254262820501481,1,0.039151937218261317,True
+Model 08,Income: Middle vs Lower,-0.14; -0.01,0.1801508628633036,1,0.6712436234387307,False
+Model 08,Income: Upper vs Lower,-0.34; -0.77,1.0266341950545683,1,0.3109505115375316,False
+Model 08,Race: Black non-Hispanic vs White non-Hispanic,0.10; 0.85,4.479642614073539,1,0.03430089297126126,True
+Model 08,Race: Hispanic vs White non-Hispanic,0.03; 0.45,1.536104943194839,1,0.21519850897620396,False
+Model 08,Race: Other vs White non-Hispanic,-0.47; 0.01,0.5861318766445246,1,0.4439188082416906,False
+Model 08,Race: Asian non-Hispanic vs White non-Hispanic,0.44; 0.27,0.11804574392655073,1,0.7311637794761011,False
+Model 08,Ideology: Very conservative vs Moderate,-0.23; -0.31,0.018474568873150816,1,0.8918835866954128,False
+Model 08,Ideology: Conservative vs Moderate,-0.17; 0.06,0.4351564605296446,1,0.5094695381224412,False
+Model 08,Ideology: Liberal vs Moderate,-0.04; -0.09,0.018327647688609307,1,0.8923117186292442,False
+Model 08,Ideology: Very liberal vs Moderate,0.02; -0.76,1.6632285468094103,1,0.19716797516448106,False
+Model 08,Party: Democrat/Lean Democrat vs Republican/Lean Republican,0.19; 0.34,0.24922930106399016,1,0.6176182737610887,False
+Model 08,AI awareness: A little vs Nothing at all,-0.58; -0.24,0.31925037944340096,1,0.5720584880446624,False
+Model 08,AI awareness: A lot vs Nothing at all,-0.83; -0.10,1.4065310049053839,1,0.2356331208277852,False
+Model 08,Concern: More excited than concerned vs Equal,0.76; 0.55,0.35725971717943,1,0.5500320711684652,False
+Model 08,Concern: More concerned than excited vs Equal,-0.69; -0.79,0.128907202349499,1,0.7195677903970512,False
+Model 08,AI interaction: Several times/week vs Less often,-0.08; -0.22,0.11381683452354655,1,0.7358398762720958,False
+Model 08,AI interaction: About once/day vs Less often,0.24; 1.20,8.83417504596441,1,0.0029564124978700103,True
+Model 08,AI interaction: Several times/day vs Less often,-0.03; 0.15,0.26941021009611127,1,0.6037276829332754,False
+Model 08,AI interaction: Almost constantly vs Less often,-0.12; 0.01,0.05234573955196212,1,0.8190306524206192,False
+Model 08,AI control: Not too much vs None,-0.22; -0.08,0.12440489777501973,1,0.7243052732009128,False
+Model 08,AI control: Some vs None,0.01; -0.16,0.14332344773479658,1,0.7049991569724308,False
+Model 08,AI control: Quite a bit vs None,0.37; 0.28,0.030324743489183157,1,0.8617554291948408,False
+Model 08,AI control: A great deal vs None,0.03; 1.05,4.103635888635777,1,0.04279109773373856,True
+Model 09,Age: 30-49 vs 18-29,-0.34; 0.10,1.385169056475659,1,0.23922262750868312,False
+Model 09,Age: 50-64 vs 18-29,-0.29; -0.29,9.494401628054233e-06,1,0.9975414832369534,False
+Model 09,Age: 65+ vs 18-29,-0.30; -0.55,0.28071588653914264,1,0.5962323828548471,False
+Model 09,Gender: Woman vs Man,-0.06; -0.14,0.08270150325804931,1,0.7736692585826459,False
+Model 09,Education: Some college vs High school or less,-0.12; -0.47,0.8844150266097701,1,0.34699528389313194,False
+Model 09,Education: College graduate+ vs High school or less,-0.03; -0.40,1.1312297103233917,1,0.2875131914103173,False
+Model 09,Income: Middle vs Lower,-0.14; -0.39,0.5682989471372154,1,0.4509356623067228,False
+Model 09,Income: Upper vs Lower,-0.12; -0.89,3.3667602303432482,1,0.06652445640247653,False
+Model 09,Race: Black non-Hispanic vs White non-Hispanic,0.04; 0.85,4.104510061438249,1,0.042768981472987216,True
+Model 09,Race: Hispanic vs White non-Hispanic,0.03; 0.69,3.5101842322299195,1,0.060992672777872486,False
+Model 09,Race: Other vs White non-Hispanic,0.03; 1.15,6.447041174441959,1,0.01111372780628861,True
+Model 09,Race: Asian non-Hispanic vs White non-Hispanic,-0.21; 0.58,3.6666472624428725,1,0.055511744446388026,False
+Model 09,Ideology: Very conservative vs Moderate,0.18; 0.43,0.32469795445390826,1,0.5687979308550646,False
+Model 09,Ideology: Conservative vs Moderate,0.09; 0.16,0.03529357778832307,1,0.8509818133907969,False
+Model 09,Ideology: Liberal vs Moderate,0.19; 0.57,1.1293574821585293,1,0.28791243058745963,False
+Model 09,Ideology: Very liberal vs Moderate,-0.01; -0.78,1.3551911111337611,1,0.24437264585282167,False
+Model 09,Party: Democrat/Lean Democrat vs Republican/Lean Republican,0.17; -0.20,1.1946077542923421,1,0.2744020841690953,False
+Model 09,AI awareness: A little vs Nothing at all,-0.52; -0.54,0.0014444601959381095,1,0.969682854543309,False
+Model 09,AI awareness: A lot vs Nothing at all,-0.60; -0.68,0.01582721112866055,1,0.8998852987386372,False
+Model 09,Concern: More excited than concerned vs Equal,0.53; 0.50,0.008818185613990549,1,0.9251844672068366,False
+Model 09,Concern: More concerned than excited vs Equal,-0.42; -1.12,5.3922828416739055,1,0.02022599348781826,True
+Model 09,AI interaction: Several times/week vs Less often,0.07; -0.01,0.04600460432261832,1,0.830167428720994,False
+Model 09,AI interaction: About once/day vs Less often,-0.17; 0.57,3.1263246646261913,1,0.0770372368938993,False
+Model 09,AI interaction: Several times/day vs Less often,-0.14; -0.16,0.0016175334893389051,1,0.9679188717335042,False
+Model 09,AI interaction: Almost constantly vs Less often,-0.60; -0.20,0.5742933328355578,1,0.4485578862494983,False
+Model 09,AI control: Not too much vs None,0.31; -0.27,2.348327869482531,1,0.1254174723490284,False
+Model 09,AI control: Some vs None,0.40; -0.73,6.934703566381352,1,0.008453907294667277,True
+Model 09,AI control: Quite a bit vs None,0.89; -0.21,5.480640795972534,1,0.019228208974716682,True
+Model 09,AI control: A great deal vs None,0.93; 0.90,0.004373452152381019,1,0.9472726697134966,False

@@ -3,12 +3,15 @@ message: "If you use this code or its outputs, please cite it as below."
 type: software
 title: "Public Perceptions of AI Across Professional Domains Among U.S. Adults: analysis code and outputs"
 abstract: >-
-  MATLAB code and outputs for a secondary analysis of Pew Research Center
-  American Trends Panel Wave 152 (N = 5,410), comparing perceptions of AI
-  capability, future impact and employment impact in Health/Medicine,
-  News/Journalism and Arts/Creative work using survey-weighted descriptive
-  estimates, Friedman/Wilcoxon tests with Holm adjustment, and survey-weighted
-  multinomial logistic regression.
+  Python and MATLAB code and outputs for a secondary analysis of Pew Research
+  Center American Trends Panel Wave 152 (N = 5,410), comparing perceived AI
+  performance relative to humans, anticipated impact and anticipated
+  employment change in Health/Medicine, News/Journalism and Arts/Creative work.
+  Version 1.1.0 adds the Python analysis reported in the paper: weighted
+  estimates with bootstrap confidence intervals, weighted multinomial logistic
+  regression with robust standard errors, sample-flow and balance checks, and
+  sensitivity analyses (collapsed categories, partial proportional odds,
+  multiple imputation).
 authors:
   - family-names: Ali
     given-names: Muhammad Aarij
@@ -18,6 +21,8 @@ authors:
     given-names: Midhah
     affiliation: "Department of International Relations, National Defence University, Islamabad, Pakistan"
 license: MIT
+version: 1.1.0
+date-released: "2026-12-04"
 doi: 10.5281/zenodo.24771389
 repository-code: "https://github.com/AarijAli7/pew-w152-ai-domain-perceptions"
 keywords:
@@ -26,6 +31,8 @@ keywords:
   - Pew Research Center
   - American Trends Panel
   - multinomial logistic regression
+  - survey weights
+  - Python
   - MATLAB
 references:
   - type: data

@@ -1,0 +1,53 @@
+Covariate,Variable,Code,Category,n_Form1,n_Form2,Unw_pct_Form1,Unw_pct_Form2,SMD_unweighted,W_pct_Form1,W_pct_Form2,SMD_weighted,Flag_absSMD_ge_0.10
+Age,F_AGECAT,1,18-29,377,386,13.96,14.25,-0.008,19.59,20.11,-0.013,False
+Age,F_AGECAT,2,30-49,958,925,35.47,34.15,0.028,33.43,32.98,0.009,False
+Age,F_AGECAT,3,50-64,662,680,24.51,25.1,-0.014,24.31,24.33,-0.001,False
+Age,F_AGECAT,4,65+,689,706,25.51,26.06,-0.013,22.24,22.15,0.002,False
+Age,F_AGECAT,99,Refused,15,12,0.56,0.44,0.016,0.43,0.42,0.002,False
+Gender,F_GENDER,1,Man,1363,1326,50.46,48.95,0.03,48.14,48.16,-0.0,False
+Gender,F_GENDER,2,Woman,1311,1356,48.54,50.06,-0.03,50.44,50.53,-0.002,False
+Gender,F_GENDER,3,In some other way,15,16,0.56,0.59,-0.005,0.85,0.56,0.034,False
+Gender,F_GENDER,99,Refused,12,11,0.44,0.41,0.006,0.58,0.74,-0.021,False
+Education,F_EDUCCAT,1,College graduate+,1179,1130,43.65,41.71,0.039,33.94,33.99,-0.001,False
+Education,F_EDUCCAT,2,Some college,820,810,30.36,29.9,0.01,29.53,29.42,0.002,False
+Education,F_EDUCCAT,3,High school or less,694,764,25.69,28.2,-0.057,35.98,36.3,-0.007,False
+Education,F_EDUCCAT,99,Refused,8,5,0.3,0.18,0.023,0.55,0.28,0.042,False
+Income,F_INC_TIER2,1,Lower,682,723,25.25,26.69,-0.033,30.24,31.55,-0.028,False
+Income,F_INC_TIER2,2,Middle,1282,1269,47.46,46.84,0.012,45.95,44.9,0.021,False
+Income,F_INC_TIER2,3,Upper,570,553,21.1,20.41,0.017,16.77,16.44,0.009,False
+Income,F_INC_TIER2,99,Refused,167,164,6.18,6.05,0.005,7.03,7.11,-0.003,False
+Race/ethnicity,F_RACETHNMOD,1,White non-Hispanic,1535,1591,56.83,58.73,-0.038,60.98,60.76,0.005,False
+Race/ethnicity,F_RACETHNMOD,2,Black non-Hispanic,315,323,11.66,11.92,-0.008,11.2,11.31,-0.003,False
+Race/ethnicity,F_RACETHNMOD,3,Hispanic,449,389,16.62,14.36,0.063,16.37,16.49,-0.003,False
+Race/ethnicity,F_RACETHNMOD,4,Other,100,111,3.7,4.1,-0.02,4.35,4.32,0.001,False
+Race/ethnicity,F_RACETHNMOD,5,Asian non-Hispanic,278,273,10.29,10.08,0.007,6.17,6.08,0.003,False
+Race/ethnicity,F_RACETHNMOD,99,Refused,24,22,0.89,0.81,0.008,0.93,1.04,-0.011,False
+Ideology,F_IDEO,1,Very conservative,209,255,7.74,9.41,-0.06,8.01,10.04,-0.071,False
+Ideology,F_IDEO,2,Conservative,645,669,23.88,24.7,-0.019,24.06,25.0,-0.022,False
+Ideology,F_IDEO,3,Moderate,1069,1058,39.58,39.06,0.011,40.22,39.32,0.018,False
+Ideology,F_IDEO,4,Liberal,505,477,18.7,17.61,0.028,17.26,15.69,0.042,False
+Ideology,F_IDEO,5,Very liberal,213,202,7.89,7.46,0.016,6.88,7.31,-0.017,False
+Ideology,F_IDEO,99,Refused,60,48,2.22,1.77,0.032,3.57,2.64,0.053,False
+Party,F_PARTYSUM_FINAL,1,Rep/Lean Rep,1225,1249,45.35,46.11,-0.015,46.89,47.06,-0.003,False
+Party,F_PARTYSUM_FINAL,2,Dem/Lean Dem,1371,1368,50.76,50.5,0.005,46.32,46.38,-0.001,False
+Party,F_PARTYSUM_FINAL,9,DK/Refused/No lean,105,92,3.89,3.4,0.026,6.79,6.56,0.009,False
+AI awareness,AI_HEARD_W152,1,A lot,1173,1177,43.43,43.45,-0.0,39.6,40.93,-0.027,False
+AI awareness,AI_HEARD_W152,2,A little,1413,1399,52.31,51.64,0.013,54.39,52.59,0.036,False
+AI awareness,AI_HEARD_W152,3,Nothing at all,107,124,3.96,4.58,-0.03,5.82,6.16,-0.014,False
+AI awareness,AI_HEARD_W152,99,Refused/Web blank,8,9,0.3,0.33,-0.006,0.19,0.32,-0.027,False
+Concern vs excitement,CNCEXC_W152,1,More excited,313,300,11.59,11.07,0.016,10.87,10.76,0.003,False
+Concern vs excitement,CNCEXC_W152,2,More concerned,1316,1359,48.72,50.17,-0.029,49.81,51.19,-0.027,False
+Concern vs excitement,CNCEXC_W152,3,Equally,1053,1038,38.99,38.32,0.014,38.5,37.48,0.021,False
+Concern vs excitement,CNCEXC_W152,99,Refused/Web blank,19,12,0.7,0.44,0.035,0.82,0.57,0.03,False
+AI interaction,USEAI_W152,1,Almost constantly,139,120,5.15,4.43,0.034,4.39,4.01,0.019,False
+AI interaction,USEAI_W152,2,Several times a day,640,682,23.69,25.18,-0.034,22.04,23.55,-0.036,False
+AI interaction,USEAI_W152,3,About once a day,363,343,13.44,12.66,0.023,12.92,12.32,0.018,False
+AI interaction,USEAI_W152,4,Several times a week,485,469,17.96,17.31,0.017,17.13,17.0,0.003,False
+AI interaction,USEAI_W152,5,Less often,1056,1080,39.1,39.87,-0.016,42.71,42.44,0.006,False
+AI interaction,USEAI_W152,99,Refused/Web blank,18,15,0.67,0.55,0.014,0.81,0.68,0.015,False
+AI control,AICONTROL1_W152,1,A great deal,109,119,4.04,4.39,-0.018,4.45,4.95,-0.024,False
+AI control,AICONTROL1_W152,2,Quite a bit,216,243,8.0,8.97,-0.035,8.1,9.63,-0.054,False
+AI control,AICONTROL1_W152,3,Some,740,730,27.4,26.95,0.01,27.21,26.53,0.015,False
+AI control,AICONTROL1_W152,4,Not too much,1132,1158,41.91,42.75,-0.017,40.46,41.94,-0.03,False
+AI control,AICONTROL1_W152,5,None (no control),492,441,18.22,16.28,0.051,19.2,16.38,0.074,False
+AI control,AICONTROL1_W152,99,Refused/Web blank,12,18,0.44,0.66,-0.03,0.58,0.57,0.001,False

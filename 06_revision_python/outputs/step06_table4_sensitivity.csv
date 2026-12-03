@@ -1,0 +1,9 @@
+Analysis,Contrast,N_estimates,Sig_p_lt_.05_less_favourable,Sig_p_lt_.05_more_favourable,Models_valid,Coefficients_p_lt_.05,Note
+"Main (multinomial, robust SE)",More concerned vs equally,24,24,0,9/9,222/696,With model-based SEs (original analysis): 260/696 aRORs with p < .05
+"Main (multinomial, robust SE)",More excited vs equally,24,0,14,9/9,222/696,With model-based SEs (original analysis): 260/696 aRORs with p < .05
+Collapsed categories,More concerned vs equally,24,24,0,9/9,,Cells < 10: 48 → 12; p < .05 status changed for 15 of 408 aRORs present in both codings
+Collapsed categories,More excited vs equally,24,0,13,9/9,,Cells < 10: 48 → 12; p < .05 status changed for 15 of 408 aRORs present in both codings
+Multiple imputation,More concerned vs equally,24,24,0,9/9,211/696,215–450 respondents added per model; largest fraction of missing information 0.19
+Multiple imputation,More excited vs equally,24,0,12,9/9,211/696,215–450 respondents added per model; largest fraction of missing information 0.19
+Partial proportional odds,More concerned vs equally,24,24,0,9/9,,Valid models 9/9; 3–11 predictors with threshold-specific coefficients per model
+Partial proportional odds,More excited vs equally,24,0,23,9/9,,Valid models 9/9; 3–11 predictors with threshold-specific coefficients per model

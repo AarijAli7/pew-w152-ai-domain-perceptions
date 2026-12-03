@@ -1,0 +1,73 @@
+Analysis,Contrast,Model,N_estimates,Sig_p_lt_.05_less_favourable,Sig_p_lt_.05_more_favourable,Not_sig,Beta_min,Beta_max
+"Main (multinomial, robust SE)",More concerned vs equally,Model 01,2,2,0,0,-0.898,-0.793
+"Main (multinomial, robust SE)",More concerned vs equally,Model 02,2,2,0,0,-0.784,-0.637
+"Main (multinomial, robust SE)",More concerned vs equally,Model 03,2,2,0,0,-0.398,-0.372
+"Main (multinomial, robust SE)",More concerned vs equally,Model 04,4,4,0,0,-2.585,-0.899
+"Main (multinomial, robust SE)",More concerned vs equally,Model 05,4,4,0,0,-1.975,-0.785
+"Main (multinomial, robust SE)",More concerned vs equally,Model 06,4,4,0,0,-2.295,-0.918
+"Main (multinomial, robust SE)",More concerned vs equally,Model 07,2,2,0,0,-1.02,-0.767
+"Main (multinomial, robust SE)",More concerned vs equally,Model 08,2,2,0,0,-0.931,-0.641
+"Main (multinomial, robust SE)",More concerned vs equally,Model 09,2,2,0,0,-1.244,-0.318
+"Main (multinomial, robust SE)",More excited vs equally,Model 01,2,0,1,1,0.207,0.422
+"Main (multinomial, robust SE)",More excited vs equally,Model 02,2,0,2,0,0.418,0.705
+"Main (multinomial, robust SE)",More excited vs equally,Model 03,2,0,1,1,0.123,0.416
+"Main (multinomial, robust SE)",More excited vs equally,Model 04,4,0,0,4,-1.026,0.627
+"Main (multinomial, robust SE)",More excited vs equally,Model 05,4,0,2,2,0.232,2.026
+"Main (multinomial, robust SE)",More excited vs equally,Model 06,4,0,3,1,0.276,2.183
+"Main (multinomial, robust SE)",More excited vs equally,Model 07,2,0,1,1,-0.059,0.957
+"Main (multinomial, robust SE)",More excited vs equally,Model 08,2,0,2,0,0.758,0.808
+"Main (multinomial, robust SE)",More excited vs equally,Model 09,2,0,2,0,0.481,0.74
+Collapsed categories,More concerned vs equally,Model 01,2,2,0,0,-0.913,-0.821
+Collapsed categories,More concerned vs equally,Model 02,2,2,0,0,-0.817,-0.661
+Collapsed categories,More concerned vs equally,Model 03,2,2,0,0,-0.422,-0.401
+Collapsed categories,More concerned vs equally,Model 04,4,4,0,0,-2.615,-0.941
+Collapsed categories,More concerned vs equally,Model 05,4,4,0,0,-1.986,-0.801
+Collapsed categories,More concerned vs equally,Model 06,4,4,0,0,-2.226,-0.912
+Collapsed categories,More concerned vs equally,Model 07,2,2,0,0,-1.001,-0.768
+Collapsed categories,More concerned vs equally,Model 08,2,2,0,0,-0.921,-0.664
+Collapsed categories,More concerned vs equally,Model 09,2,2,0,0,-1.21,-0.323
+Collapsed categories,More excited vs equally,Model 01,2,0,1,1,0.216,0.425
+Collapsed categories,More excited vs equally,Model 02,2,0,2,0,0.4,0.681
+Collapsed categories,More excited vs equally,Model 03,2,0,1,1,0.139,0.432
+Collapsed categories,More excited vs equally,Model 04,4,0,0,4,-1.07,0.613
+Collapsed categories,More excited vs equally,Model 05,4,0,2,2,0.125,1.988
+Collapsed categories,More excited vs equally,Model 06,4,0,3,1,0.138,2.143
+Collapsed categories,More excited vs equally,Model 07,2,0,1,1,-0.055,0.927
+Collapsed categories,More excited vs equally,Model 08,2,0,2,0,0.735,0.794
+Collapsed categories,More excited vs equally,Model 09,2,0,1,1,0.442,0.706
+Multiple imputation,More concerned vs equally,Model 01,2,2,0,0,-0.829,-0.8
+Multiple imputation,More concerned vs equally,Model 02,2,2,0,0,-0.733,-0.651
+Multiple imputation,More concerned vs equally,Model 03,2,2,0,0,-0.339,-0.302
+Multiple imputation,More concerned vs equally,Model 04,4,4,0,0,-2.553,-0.914
+Multiple imputation,More concerned vs equally,Model 05,4,4,0,0,-1.906,-0.797
+Multiple imputation,More concerned vs equally,Model 06,4,4,0,0,-2.387,-0.965
+Multiple imputation,More concerned vs equally,Model 07,2,2,0,0,-1.022,-0.766
+Multiple imputation,More concerned vs equally,Model 08,2,2,0,0,-0.962,-0.622
+Multiple imputation,More concerned vs equally,Model 09,2,2,0,0,-0.976,-0.491
+Multiple imputation,More excited vs equally,Model 01,2,0,1,1,0.107,0.371
+Multiple imputation,More excited vs equally,Model 02,2,0,2,0,0.344,0.701
+Multiple imputation,More excited vs equally,Model 03,2,0,0,2,0.068,0.314
+Multiple imputation,More excited vs equally,Model 04,4,0,0,4,-0.456,0.88
+Multiple imputation,More excited vs equally,Model 05,4,0,3,1,0.507,2.013
+Multiple imputation,More excited vs equally,Model 06,4,0,3,1,0.044,1.641
+Multiple imputation,More excited vs equally,Model 07,2,0,1,1,0.053,0.961
+Multiple imputation,More excited vs equally,Model 08,2,0,1,1,0.595,0.673
+Multiple imputation,More excited vs equally,Model 09,2,0,1,1,0.479,0.631
+Partial proportional odds,More concerned vs equally,Model 01,2,2,0,0,-0.852,-0.608
+Partial proportional odds,More concerned vs equally,Model 02,2,2,0,0,-0.658,-0.658
+Partial proportional odds,More concerned vs equally,Model 03,2,2,0,0,-0.334,-0.334
+Partial proportional odds,More concerned vs equally,Model 04,4,4,0,0,-1.619,-0.794
+Partial proportional odds,More concerned vs equally,Model 05,4,4,0,0,-1.104,-1.104
+Partial proportional odds,More concerned vs equally,Model 06,4,4,0,0,-1.075,-1.075
+Partial proportional odds,More concerned vs equally,Model 07,2,2,0,0,-0.739,-0.739
+Partial proportional odds,More concerned vs equally,Model 08,2,2,0,0,-0.694,-0.694
+Partial proportional odds,More concerned vs equally,Model 09,2,2,0,0,-1.009,-0.432
+Partial proportional odds,More excited vs equally,Model 01,2,0,2,0,0.36,0.36
+Partial proportional odds,More excited vs equally,Model 02,2,0,2,0,0.547,0.547
+Partial proportional odds,More excited vs equally,Model 03,2,0,2,0,0.307,0.307
+Partial proportional odds,More excited vs equally,Model 04,4,0,4,0,1.042,1.042
+Partial proportional odds,More excited vs equally,Model 05,4,0,4,0,1.082,1.082
+Partial proportional odds,More excited vs equally,Model 06,4,0,4,0,1.095,1.095
+Partial proportional odds,More excited vs equally,Model 07,2,0,1,1,0.195,0.768
+Partial proportional odds,More excited vs equally,Model 08,2,0,2,0,0.729,0.729
+Partial proportional odds,More excited vs equally,Model 09,2,0,2,0,0.525,0.525

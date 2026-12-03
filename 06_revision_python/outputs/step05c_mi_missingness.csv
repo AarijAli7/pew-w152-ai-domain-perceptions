@@ -1,0 +1,10 @@
+Model,Item,N_MI,Missing_Age,Missing_Gender,Missing_Education,Missing_Income,Missing_Race/ethnicity,Missing_Ideology,Missing_Party,Missing_AI awareness,Missing_Concern vs excitement,Missing_AI interaction,Missing_AI control,Respondents_with_any_missing
+Model 01,Medical diagnosis,4053,21,16,9,221,33,56,115,13,18,16,19,410
+Model 02,News-story writing,4357,23,17,10,238,34,68,125,14,17,18,20,450
+Model 03,Song writing,4150,19,18,9,229,33,65,121,13,15,15,15,422
+Model 04,Medical care,2280,13,8,8,122,20,33,75,6,10,10,9,241
+Model 05,News people get,2309,11,10,4,138,17,33,66,9,9,11,12,249
+Model 06,Arts and entertainment,2288,11,10,4,131,18,35,68,8,8,10,11,244
+Model 07,Medical doctors,2180,11,9,5,115,14,33,68,6,10,9,10,223
+Model 08,Journalists,2194,12,10,3,118,17,28,62,8,7,9,12,223
+Model 09,Musicians,2171,9,10,4,113,14,32,64,6,8,10,8,215

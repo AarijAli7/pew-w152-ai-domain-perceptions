@@ -1,0 +1,8 @@
+# Python analysis in 06_revision_python/ (tested with Python 3.13.18)
+numpy==2.5.3
+scipy==1.18.1
+pandas==3.0.5
+matplotlib==3.11.2
+pillow==13.0.0
+python-docx==1.2.0      # only for step06_online_resources.py
+openpyxl==3.1.5          # step01 reads the Pew codebook (.xlsx)

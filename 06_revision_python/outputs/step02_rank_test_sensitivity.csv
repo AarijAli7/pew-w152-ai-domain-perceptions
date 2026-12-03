@@ -1,0 +1,11 @@
+Outcome_family,Test,Contrast,N1,N2,Statistic,Raw_p,Holm_p
+Human-AI comparative performance,Friedman (unweighted),all three domains,3292,3292,292.81,2.61e-64,
+Human-AI comparative performance,Wilcoxon signed-rank (unweighted),Health/Medicine vs News/Journalism,3292,3292,444337.5,6.28e-28,1.26e-27
+Human-AI comparative performance,Wilcoxon signed-rank (unweighted),Health/Medicine vs Arts/Creative,3292,3292,422979.0,1.36e-61,4.08e-61
+Human-AI comparative performance,Wilcoxon signed-rank (unweighted),News/Journalism vs Arts/Creative,3292,3292,268375.5,3.85e-16,3.85e-16
+Anticipated future impact,Wilcoxon rank-sum (unweighted),Health/Medicine vs News/Journalism,2293,2324,4098520.0,9.84e-231,2.95e-230
+Anticipated future impact,Wilcoxon rank-sum (unweighted),Health/Medicine vs Arts/Creative,2293,2304,3632539.0,4.12e-113,8.23e-113
+Anticipated future impact,Wilcoxon signed-rank (unweighted),News/Journalism vs Arts/Creative,2164,2164,187953.5,1.48e-50,1.48e-50
+Anticipated employment impact,Wilcoxon rank-sum (unweighted),Health/Medicine vs News/Journalism,2191,2208,3411502.5,1.52e-156,4.56e-156
+Anticipated employment impact,Wilcoxon rank-sum (unweighted),Health/Medicine vs Arts/Creative,2191,2184,3004375.5,2.43e-60,4.86e-60
+Anticipated employment impact,Wilcoxon signed-rank (unweighted),News/Journalism vs Arts/Creative,1989,1989,51776.0,6.35e-33,6.35e-33

@@ -1,0 +1,5 @@
+Variable,Label,N_unique,Role
+FORM_W152,"X_FORM_W152. Flag to randomly assign panelists to one of two forms (Form 1, Form 2) and weight within form   ATP source: Randomly assigned for each survey.",2,random form assignment (split-form design)
+F_METRO,Metropolitan area indicator,2,weighting/benchmark dimension (not a sampling stratum or PSU)
+F_CREGION,Census region,4,weighting/benchmark dimension (not a sampling stratum or PSU)
+WEIGHT_W152,Wave 152 weight,5300,final survey weight

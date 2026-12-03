@@ -1,0 +1,10 @@
+Model,Item,N,Parameters_original,Parameters_collapsed,Cells_lt10_original,Min_cell_original,Cells_lt10_collapsed,Min_cell_collapsed,Converged_original,Converged_collapsed,Shared_terms,Max_abs_beta_change,Sign_changes,Sig_lost,Sig_gained,Concern_sig_same_direction,Excited_sig
+Model 01,Medical diagnosis,3643,60,48,0,16,0,82,True,True,34.0,0.034,1.0,0.0,0.0,2/2,1/2
+Model 02,News-story writing,3907,60,48,0,17,0,117,True,True,34.0,0.046,1.0,1.0,0.0,2/2,2/2
+Model 03,Song writing,3728,60,48,0,14,0,81,True,True,34.0,0.041,0.0,0.0,2.0,2/2,1/2
+Model 04,Medical care,2039,120,96,11,4,2,4,True,True,68.0,0.113,0.0,0.0,2.0,4/4,0/4
+Model 05,News people get,2060,120,96,19,1,8,6,True,True,68.0,0.264,0.0,0.0,1.0,4/4,2/4
+Model 06,Arts and entertainment,2044,120,96,5,2,0,13,True,True,68.0,0.178,0.0,0.0,4.0,4/4,3/4
+Model 07,Medical doctors,1957,60,48,2,6,0,22,True,True,34.0,0.068,0.0,1.0,1.0,2/2,1/2
+Model 08,Journalists,1971,60,48,7,2,2,8,True,True,34.0,0.171,0.0,0.0,0.0,2/2,2/2
+Model 09,Musicians,1956,60,48,4,5,0,12,True,True,34.0,0.183,1.0,2.0,1.0,2/2,1/2

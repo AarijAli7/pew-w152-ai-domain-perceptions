@@ -1,0 +1,49 @@
+Model,Item,Covariate,Covariate_code,Outcome_Category,Cell_n,Covariate_category_n
+Model 04,Medical care,Race/ethnicity,5,Very negative,6,236
+Model 04,Medical care,AI awareness,3,Very negative,5,41
+Model 04,Medical care,AI awareness,3,Very positive,6,41
+Model 04,Medical care,AI awareness,3,Somewhat negative,5,41
+Model 04,Medical care,Concern vs excitement,1,Very negative,4,271
+Model 04,Medical care,Concern vs excitement,1,Somewhat negative,8,271
+Model 04,Medical care,AI interaction,1,Very negative,7,119
+Model 04,Medical care,AI interaction,1,Somewhat negative,9,119
+Model 04,Medical care,AI control,1,Very negative,4,86
+Model 04,Medical care,AI control,1,Somewhat negative,5,86
+Model 04,Medical care,AI control,2,Very negative,8,176
+Model 05,News people get,Age,1,Very positive,9,302
+Model 05,News people get,Age,4,Very positive,9,492
+Model 05,News people get,Income,3,Very positive,7,486
+Model 05,News people get,Race/ethnicity,3,Very positive,6,307
+Model 05,News people get,Race/ethnicity,4,Very positive,2,84
+Model 05,News people get,Race/ethnicity,4,Somewhat positive,5,84
+Model 05,News people get,Ideology,1,Very positive,6,196
+Model 05,News people get,Ideology,2,Very positive,8,530
+Model 05,News people get,Ideology,4,Very positive,9,382
+Model 05,News people get,Ideology,5,Very positive,1,160
+Model 05,News people get,AI awareness,3,Very positive,1,43
+Model 05,News people get,AI awareness,3,Somewhat positive,7,43
+Model 05,News people get,AI awareness,3,Somewhat negative,3,43
+Model 05,News people get,Concern vs excitement,2,Very positive,8,1049
+Model 05,News people get,AI interaction,1,Very positive,9,109
+Model 05,News people get,AI interaction,3,Very positive,7,280
+Model 05,News people get,AI interaction,4,Very positive,6,388
+Model 05,News people get,AI control,2,Very positive,8,202
+Model 05,News people get,AI control,5,Very positive,6,297
+Model 06,Arts and entertainment,Race/ethnicity,4,Very positive,2,84
+Model 06,Arts and entertainment,Ideology,5,Very positive,8,165
+Model 06,Arts and entertainment,AI awareness,3,Very positive,7,43
+Model 06,Arts and entertainment,AI awareness,3,Somewhat positive,4,43
+Model 06,Arts and entertainment,AI awareness,3,Somewhat negative,7,43
+Model 07,Medical doctors,Race/ethnicity,4,More jobs,6,72
+Model 07,Medical doctors,AI awareness,3,More jobs,8,48
+Model 08,Journalists,Race/ethnicity,4,More jobs,2,80
+Model 08,Journalists,Ideology,1,More jobs,6,187
+Model 08,Journalists,Ideology,5,More jobs,3,155
+Model 08,Journalists,AI awareness,3,More jobs,5,39
+Model 08,Journalists,AI interaction,1,More jobs,7,99
+Model 08,Journalists,AI interaction,4,More jobs,9,375
+Model 08,Journalists,AI control,5,More jobs,8,289
+Model 09,Musicians,Race/ethnicity,4,More jobs,7,78
+Model 09,Musicians,Ideology,5,More jobs,5,149
+Model 09,Musicians,AI awareness,3,More jobs,6,40
+Model 09,Musicians,AI interaction,1,More jobs,7,102
