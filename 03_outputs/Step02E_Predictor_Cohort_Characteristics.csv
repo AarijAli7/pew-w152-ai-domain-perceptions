@@ -1,0 +1,57 @@
+PredictorGroup,Variable,Characteristic,Code,Count,WeightedPercent
+Demographic,F_AGECAT,Age - 18-29,1,763,19.8
+Demographic,F_AGECAT,Age - 30-49,2,1883,33.2
+Demographic,F_AGECAT,Age - 50-64,3,1342,24.3
+Demographic,F_AGECAT,Age - 65+,4,1395,22.2
+Demographic,F_AGECAT,Age - Refused,99,27,0.4
+Demographic,F_GENDER,Gender - Man,1,2689,48.1
+Demographic,F_GENDER,Gender - Woman,2,2667,50.5
+Demographic,F_GENDER,Gender - In some other way,3,31,0.7
+Demographic,F_GENDER,Gender - Refused,99,23,0.7
+Demographic,F_EDUCCAT,Education - College graduate+,1,2309,34
+Demographic,F_EDUCCAT,Education - Some college,2,1630,29.5
+Demographic,F_EDUCCAT,Education - High school graduate or less,3,1458,36.1
+Demographic,F_EDUCCAT,Education - Refused,99,13,0.4
+Demographic,F_INC_TIER2,Income - Lower income,1,1405,30.9
+Demographic,F_INC_TIER2,Income - Middle income,2,2551,45.4
+Demographic,F_INC_TIER2,Income - Upper income,3,1123,16.6
+Demographic,F_INC_TIER2,Income - Refused,99,331,7.1
+Demographic,F_RACETHNMOD,Race / ethnicity - White non-Hispanic,1,3126,60.9
+Demographic,F_RACETHNMOD,Race / ethnicity - Black non-Hispanic,2,638,11.3
+Demographic,F_RACETHNMOD,Race / ethnicity - Hispanic,3,838,16.4
+Demographic,F_RACETHNMOD,Race / ethnicity - Other,4,211,4.3
+Demographic,F_RACETHNMOD,Race / ethnicity - Asian non-Hispanic,5,551,6.1
+Demographic,F_RACETHNMOD,Race / ethnicity - Refused,99,46,1
+Demographic,F_IDEO,Political ideology - Very conservative,1,464,9
+Demographic,F_IDEO,Political ideology - Conservative,2,1314,24.5
+Demographic,F_IDEO,Political ideology - Moderate,3,2127,39.8
+Demographic,F_IDEO,Political ideology - Liberal,4,982,16.5
+Demographic,F_IDEO,Political ideology - Very liberal,5,415,7.1
+Demographic,F_IDEO,Political ideology - Refused,99,108,3.1
+Demographic,F_PARTYSUM_FINAL,Political party affiliation - Republican / Lean Republican,1,2474,47
+Demographic,F_PARTYSUM_FINAL,Political party affiliation - Democrat / Lean Democrat,2,2739,46.4
+Demographic,F_PARTYSUM_FINAL,Political party affiliation - DK / Refused / No lean,9,197,6.7
+General AI,AI_HEARD_W152,Heard / read about AI - A lot,1,2350,40.3
+General AI,AI_HEARD_W152,Heard / read about AI - A little,2,2812,53.5
+General AI,AI_HEARD_W152,Heard / read about AI - Nothing at all,3,231,6
+General AI,AI_HEARD_W152,Heard / read about AI - Don't know,98,0,0
+General AI,AI_HEARD_W152,Heard / read about AI - Refused / Web blank,99,17,0.3
+General AI,CNCEXC_W152,Concern vs excitement - More excited than concerned,1,613,10.8
+General AI,CNCEXC_W152,Concern vs excitement - More concerned than excited,2,2675,50.5
+General AI,CNCEXC_W152,Concern vs excitement - Equally concerned and excited,3,2091,38
+General AI,CNCEXC_W152,Concern vs excitement - Don't know,98,0,0
+General AI,CNCEXC_W152,Concern vs excitement - Refused / Web blank,99,31,0.7
+General AI,USEAI_W152,Frequency of interaction with AI - Almost constantly,1,259,4.2
+General AI,USEAI_W152,Frequency of interaction with AI - Several times a day,2,1322,22.8
+General AI,USEAI_W152,Frequency of interaction with AI - About once a day,3,706,12.6
+General AI,USEAI_W152,Frequency of interaction with AI - Several times a week,4,954,17.1
+General AI,USEAI_W152,Frequency of interaction with AI - Less often,5,2136,42.6
+General AI,USEAI_W152,Frequency of interaction with AI - Don't know,98,0,0
+General AI,USEAI_W152,Frequency of interaction with AI - Refused / Web blank,99,33,0.7
+General AI,AICONTROL1_W152,Control over AI use in life - A great deal,1,228,4.7
+General AI,AICONTROL1_W152,Control over AI use in life - Quite a bit,2,459,8.9
+General AI,AICONTROL1_W152,Control over AI use in life - Some,3,1470,26.9
+General AI,AICONTROL1_W152,Control over AI use in life - Not too much,4,2290,41.2
+General AI,AICONTROL1_W152,Control over AI use in life - None,5,933,17.8
+General AI,AICONTROL1_W152,Control over AI use in life - Don't know,98,0,0
+General AI,AICONTROL1_W152,Control over AI use in life - Refused / Web blank,99,30,0.6

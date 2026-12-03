@@ -1,0 +1,4 @@
+Comparison,Test,N_Group1,N_Group2,Raw_p,Holm_Adjusted_p
+Medicine vs Journalism,Wilcoxon rank-sum,2293,2324,9.83766377521591e-231,2.95129913256477e-230
+Medicine vs Arts,Wilcoxon rank-sum,2293,2304,4.11637341713755e-113,8.2327468342751e-113
+Journalism vs Arts,Wilcoxon signed-rank,2164,2164,1.4800298437017e-50,1.4800298437017e-50

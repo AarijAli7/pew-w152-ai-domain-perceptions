@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or its outputs, please cite it as below."
+type: software
+title: "Public Perceptions of AI Across Professional Domains Among U.S. Adults: analysis code and outputs"
+abstract: >-
+  MATLAB code and outputs for a secondary analysis of Pew Research Center
+  American Trends Panel Wave 152 (N = 5,410), comparing perceptions of AI
+  capability, future impact and employment impact in Health/Medicine,
+  News/Journalism and Arts/Creative work using survey-weighted descriptive
+  estimates, Friedman/Wilcoxon tests with Holm adjustment, and survey-weighted
+  multinomial logistic regression.
+authors:
+  - family-names: Ali
+    given-names: Muhammad Aarij
+    affiliation: "Department of Media Sciences, Shaheed Zulfikar Ali Bhutto Institute of Science and Technology, Islamabad, Pakistan"
+    orcid: "https://orcid.org/0009-0001-0988-5015"
+  - family-names: Fatima
+    given-names: Midhah
+    affiliation: "Department of International Relations, National Defence University, Islamabad, Pakistan"
+license: MIT
+keywords:
+  - artificial intelligence
+  - public opinion
+  - Pew Research Center
+  - American Trends Panel
+  - multinomial logistic regression
+  - MATLAB
+references:
+  - type: data
+    title: "American Trends Panel Wave 152"
+    authors:
+      - name: "Pew Research Center"
+    year: 2024
+    url: "https://www.pewresearch.org/dataset/american-trends-panel-wave-152/"

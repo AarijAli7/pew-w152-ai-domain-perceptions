@@ -1,0 +1,10 @@
+Model,Domain,Outcome_Family,Outcome,Outcome_Variable,Model_N,Excluded_N,Reference_Outcome
+Model 01,Health / Medicine,Human-AI capability,Medical diagnosis,HUMANVAI_a_W152,3643,1767,AI worse
+Model 02,News / Journalism,Human-AI capability,News story writing,HUMANVAI_b_W152,3907,1503,AI worse
+Model 03,Arts / Creative,Human-AI capability,Song writing,HUMANVAI_d_W152,3728,1682,AI worse
+Model 04,Health / Medicine,Future impact,Medical care,AIFUTRIMPCT_a_W152,2039,3371,Very negative
+Model 05,News / Journalism,Future impact,News people get,AIFUTRIMPCT_j_W152,2060,3350,Very negative
+Model 06,Arts / Creative,Future impact,Arts and entertainment,AIFUTRIMPCT_f_W152,2044,3366,Very negative
+Model 07,Health / Medicine,Employment impact,Medical doctors,AIJOBIMPCT_e_W152,1957,3453,Fewer jobs
+Model 08,News / Journalism,Employment impact,Journalists,AIJOBIMPCT_g_W152,1971,3439,Fewer jobs
+Model 09,Arts / Creative,Employment impact,Musicians,AIJOBIMPCT_i_W152,1956,3454,Fewer jobs

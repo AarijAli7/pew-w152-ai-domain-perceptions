@@ -1,0 +1,4 @@
+Comparison,Test,N_Group1,N_Group2,Raw_p,Holm_Adjusted_p
+Medical doctors vs Journalists,Wilcoxon rank-sum,2191,2208,1.52068669644956e-156,4.56206008934869e-156
+Medical doctors vs Musicians,Wilcoxon rank-sum,2191,2184,2.43163695313501e-60,4.86327390627002e-60
+Journalists vs Musicians,Wilcoxon signed-rank,1989,1989,6.34335149891248e-33,6.34335149891248e-33

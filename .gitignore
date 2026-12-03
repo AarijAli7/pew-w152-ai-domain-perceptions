@@ -1,0 +1,14 @@
+# Pew raw data (redistribution not permitted)
+01_data/*
+!01_data/README.md
+
+# MATLAB
+*.asv
+*.mat
+slprj/
+
+# OS / Office temp files
+~$*
+.DS_Store
+Thumbs.db
+desktop.ini

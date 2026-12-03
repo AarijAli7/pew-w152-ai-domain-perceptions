@@ -1,0 +1,1321 @@
+Model,Outcome,Predictor_Variable,Predictor_Code,Outcome_Code,Cell_Count,IsSparse_LT10
+Model 01,Medical diagnosis,Age,1,1,173,0
+Model 01,Medical diagnosis,Age,1,2,271,0
+Model 01,Medical diagnosis,Age,1,3,107,0
+Model 01,Medical diagnosis,Age,2,1,486,0
+Model 01,Medical diagnosis,Age,2,2,590,0
+Model 01,Medical diagnosis,Age,2,3,256,0
+Model 01,Medical diagnosis,Age,3,1,335,0
+Model 01,Medical diagnosis,Age,3,2,378,0
+Model 01,Medical diagnosis,Age,3,3,195,0
+Model 01,Medical diagnosis,Age,4,1,373,0
+Model 01,Medical diagnosis,Age,4,2,290,0
+Model 01,Medical diagnosis,Age,4,3,189,0
+Model 01,Medical diagnosis,Gender,1,1,874,0
+Model 01,Medical diagnosis,Gender,1,2,649,0
+Model 01,Medical diagnosis,Gender,1,3,417,0
+Model 01,Medical diagnosis,Gender,2,1,493,0
+Model 01,Medical diagnosis,Gender,2,2,880,0
+Model 01,Medical diagnosis,Gender,2,3,330,0
+Model 01,Medical diagnosis,Education,1,1,685,0
+Model 01,Medical diagnosis,Education,1,2,666,0
+Model 01,Medical diagnosis,Education,1,3,339,0
+Model 01,Medical diagnosis,Education,2,1,388,0
+Model 01,Medical diagnosis,Education,2,2,488,0
+Model 01,Medical diagnosis,Education,2,3,232,0
+Model 01,Medical diagnosis,Education,3,1,294,0
+Model 01,Medical diagnosis,Education,3,2,375,0
+Model 01,Medical diagnosis,Education,3,3,176,0
+Model 01,Medical diagnosis,Income,1,1,300,0
+Model 01,Medical diagnosis,Income,1,2,414,0
+Model 01,Medical diagnosis,Income,1,3,165,0
+Model 01,Medical diagnosis,Income,2,1,689,0
+Model 01,Medical diagnosis,Income,2,2,800,0
+Model 01,Medical diagnosis,Income,2,3,387,0
+Model 01,Medical diagnosis,Income,3,1,378,0
+Model 01,Medical diagnosis,Income,3,2,315,0
+Model 01,Medical diagnosis,Income,3,3,195,0
+Model 01,Medical diagnosis,Race,1,1,768,0
+Model 01,Medical diagnosis,Race,1,2,924,0
+Model 01,Medical diagnosis,Race,1,3,454,0
+Model 01,Medical diagnosis,Race,2,1,135,0
+Model 01,Medical diagnosis,Race,2,2,175,0
+Model 01,Medical diagnosis,Race,2,3,82,0
+Model 01,Medical diagnosis,Race,3,1,219,0
+Model 01,Medical diagnosis,Race,3,2,221,0
+Model 01,Medical diagnosis,Race,3,3,113,0
+Model 01,Medical diagnosis,Race,4,1,48,0
+Model 01,Medical diagnosis,Race,4,2,69,0
+Model 01,Medical diagnosis,Race,4,3,19,0
+Model 01,Medical diagnosis,Race,5,1,197,0
+Model 01,Medical diagnosis,Race,5,2,140,0
+Model 01,Medical diagnosis,Race,5,3,79,0
+Model 01,Medical diagnosis,Ideology,1,1,114,0
+Model 01,Medical diagnosis,Ideology,1,2,159,0
+Model 01,Medical diagnosis,Ideology,1,3,56,0
+Model 01,Medical diagnosis,Ideology,2,1,348,0
+Model 01,Medical diagnosis,Ideology,2,2,364,0
+Model 01,Medical diagnosis,Ideology,2,3,182,0
+Model 01,Medical diagnosis,Ideology,3,1,519,0
+Model 01,Medical diagnosis,Ideology,3,2,597,0
+Model 01,Medical diagnosis,Ideology,3,3,303,0
+Model 01,Medical diagnosis,Ideology,4,1,290,0
+Model 01,Medical diagnosis,Ideology,4,2,265,0
+Model 01,Medical diagnosis,Ideology,4,3,153,0
+Model 01,Medical diagnosis,Ideology,5,1,96,0
+Model 01,Medical diagnosis,Ideology,5,2,144,0
+Model 01,Medical diagnosis,Ideology,5,3,53,0
+Model 01,Medical diagnosis,Party,1,1,624,0
+Model 01,Medical diagnosis,Party,1,2,750,0
+Model 01,Medical diagnosis,Party,1,3,352,0
+Model 01,Medical diagnosis,Party,2,1,743,0
+Model 01,Medical diagnosis,Party,2,2,779,0
+Model 01,Medical diagnosis,Party,2,3,395,0
+Model 01,Medical diagnosis,AIHeard,1,1,730,0
+Model 01,Medical diagnosis,AIHeard,1,2,673,0
+Model 01,Medical diagnosis,AIHeard,1,3,360,0
+Model 01,Medical diagnosis,AIHeard,2,1,619,0
+Model 01,Medical diagnosis,AIHeard,2,2,818,0
+Model 01,Medical diagnosis,AIHeard,2,3,371,0
+Model 01,Medical diagnosis,AIHeard,3,1,18,0
+Model 01,Medical diagnosis,AIHeard,3,2,38,0
+Model 01,Medical diagnosis,AIHeard,3,3,16,0
+Model 01,Medical diagnosis,Concern,1,1,248,0
+Model 01,Medical diagnosis,Concern,1,2,118,0
+Model 01,Medical diagnosis,Concern,1,3,101,0
+Model 01,Medical diagnosis,Concern,2,1,492,0
+Model 01,Medical diagnosis,Concern,2,2,944,0
+Model 01,Medical diagnosis,Concern,2,3,308,0
+Model 01,Medical diagnosis,Concern,3,1,627,0
+Model 01,Medical diagnosis,Concern,3,2,467,0
+Model 01,Medical diagnosis,Concern,3,3,338,0
+Model 01,Medical diagnosis,AIUse,1,1,86,0
+Model 01,Medical diagnosis,AIUse,1,2,71,0
+Model 01,Medical diagnosis,AIUse,1,3,47,0
+Model 01,Medical diagnosis,AIUse,2,1,417,0
+Model 01,Medical diagnosis,AIUse,2,2,365,0
+Model 01,Medical diagnosis,AIUse,2,3,194,0
+Model 01,Medical diagnosis,AIUse,3,1,205,0
+Model 01,Medical diagnosis,AIUse,3,2,182,0
+Model 01,Medical diagnosis,AIUse,3,3,127,0
+Model 01,Medical diagnosis,AIUse,4,1,268,0
+Model 01,Medical diagnosis,AIUse,4,2,276,0
+Model 01,Medical diagnosis,AIUse,4,3,131,0
+Model 01,Medical diagnosis,AIUse,5,1,391,0
+Model 01,Medical diagnosis,AIUse,5,2,635,0
+Model 01,Medical diagnosis,AIUse,5,3,248,0
+Model 01,Medical diagnosis,AIControl,1,1,63,0
+Model 01,Medical diagnosis,AIControl,1,2,70,0
+Model 01,Medical diagnosis,AIControl,1,3,27,0
+Model 01,Medical diagnosis,AIControl,2,1,112,0
+Model 01,Medical diagnosis,AIControl,2,2,138,0
+Model 01,Medical diagnosis,AIControl,2,3,66,0
+Model 01,Medical diagnosis,AIControl,3,1,383,0
+Model 01,Medical diagnosis,AIControl,3,2,403,0
+Model 01,Medical diagnosis,AIControl,3,3,233,0
+Model 01,Medical diagnosis,AIControl,4,1,605,0
+Model 01,Medical diagnosis,AIControl,4,2,666,0
+Model 01,Medical diagnosis,AIControl,4,3,321,0
+Model 01,Medical diagnosis,AIControl,5,1,204,0
+Model 01,Medical diagnosis,AIControl,5,2,252,0
+Model 01,Medical diagnosis,AIControl,5,3,100,0
+Model 02,News story writing,Age,1,1,153,0
+Model 02,News story writing,Age,1,2,309,0
+Model 02,News story writing,Age,1,3,130,0
+Model 02,News story writing,Age,2,1,380,0
+Model 02,News story writing,Age,2,2,706,0
+Model 02,News story writing,Age,2,3,336,0
+Model 02,News story writing,Age,3,1,244,0
+Model 02,News story writing,Age,3,2,477,0
+Model 02,News story writing,Age,3,3,270,0
+Model 02,News story writing,Age,4,1,197,0
+Model 02,News story writing,Age,4,2,461,0
+Model 02,News story writing,Age,4,3,244,0
+Model 02,News story writing,Gender,1,1,541,0
+Model 02,News story writing,Gender,1,2,1047,0
+Model 02,News story writing,Gender,1,3,508,0
+Model 02,News story writing,Gender,2,1,433,0
+Model 02,News story writing,Gender,2,2,906,0
+Model 02,News story writing,Gender,2,3,472,0
+Model 02,News story writing,Education,1,1,423,0
+Model 02,News story writing,Education,1,2,954,0
+Model 02,News story writing,Education,1,3,452,0
+Model 02,News story writing,Education,2,1,309,0
+Model 02,News story writing,Education,2,2,587,0
+Model 02,News story writing,Education,2,3,280,0
+Model 02,News story writing,Education,3,1,242,0
+Model 02,News story writing,Education,3,2,412,0
+Model 02,News story writing,Education,3,3,248,0
+Model 02,News story writing,Income,1,1,251,0
+Model 02,News story writing,Income,1,2,445,0
+Model 02,News story writing,Income,1,3,251,0
+Model 02,News story writing,Income,2,1,490,0
+Model 02,News story writing,Income,2,2,1031,0
+Model 02,News story writing,Income,2,3,494,0
+Model 02,News story writing,Income,3,1,233,0
+Model 02,News story writing,Income,3,2,477,0
+Model 02,News story writing,Income,3,3,235,0
+Model 02,News story writing,Race,1,1,471,0
+Model 02,News story writing,Race,1,2,1268,0
+Model 02,News story writing,Race,1,3,560,0
+Model 02,News story writing,Race,2,1,128,0
+Model 02,News story writing,Race,2,2,179,0
+Model 02,News story writing,Race,2,3,127,0
+Model 02,News story writing,Race,3,1,186,0
+Model 02,News story writing,Race,3,2,253,0
+Model 02,News story writing,Race,3,3,159,0
+Model 02,News story writing,Race,4,1,33,0
+Model 02,News story writing,Race,4,2,90,0
+Model 02,News story writing,Race,4,3,32,0
+Model 02,News story writing,Race,5,1,156,0
+Model 02,News story writing,Race,5,2,163,0
+Model 02,News story writing,Race,5,3,102,0
+Model 02,News story writing,Ideology,1,1,74,0
+Model 02,News story writing,Ideology,1,2,182,0
+Model 02,News story writing,Ideology,1,3,82,0
+Model 02,News story writing,Ideology,2,1,256,0
+Model 02,News story writing,Ideology,2,2,440,0
+Model 02,News story writing,Ideology,2,3,267,0
+Model 02,News story writing,Ideology,3,1,430,0
+Model 02,News story writing,Ideology,3,2,657,0
+Model 02,News story writing,Ideology,3,3,419,0
+Model 02,News story writing,Ideology,4,1,170,0
+Model 02,News story writing,Ideology,4,2,425,0
+Model 02,News story writing,Ideology,4,3,170,0
+Model 02,News story writing,Ideology,5,1,44,0
+Model 02,News story writing,Ideology,5,2,249,0
+Model 02,News story writing,Ideology,5,3,42,0
+Model 02,News story writing,Party,1,1,504,0
+Model 02,News story writing,Party,1,2,847,0
+Model 02,News story writing,Party,1,3,485,0
+Model 02,News story writing,Party,2,1,470,0
+Model 02,News story writing,Party,2,2,1106,0
+Model 02,News story writing,Party,2,3,495,0
+Model 02,News story writing,AIHeard,1,1,494,0
+Model 02,News story writing,AIHeard,1,2,981,0
+Model 02,News story writing,AIHeard,1,3,427,0
+Model 02,News story writing,AIHeard,2,1,463,0
+Model 02,News story writing,AIHeard,2,2,942,0
+Model 02,News story writing,AIHeard,2,3,515,0
+Model 02,News story writing,AIHeard,3,1,17,0
+Model 02,News story writing,AIHeard,3,2,30,0
+Model 02,News story writing,AIHeard,3,3,38,0
+Model 02,News story writing,Concern,1,1,205,0
+Model 02,News story writing,Concern,1,2,151,0
+Model 02,News story writing,Concern,1,3,132,0
+Model 02,News story writing,Concern,2,1,344,0
+Model 02,News story writing,Concern,2,2,1161,0
+Model 02,News story writing,Concern,2,3,410,0
+Model 02,News story writing,Concern,3,1,425,0
+Model 02,News story writing,Concern,3,2,641,0
+Model 02,News story writing,Concern,3,3,438,0
+Model 02,News story writing,AIUse,1,1,76,0
+Model 02,News story writing,AIUse,1,2,87,0
+Model 02,News story writing,AIUse,1,3,52,0
+Model 02,News story writing,AIUse,2,1,268,0
+Model 02,News story writing,AIUse,2,2,540,0
+Model 02,News story writing,AIUse,2,3,253,0
+Model 02,News story writing,AIUse,3,1,148,0
+Model 02,News story writing,AIUse,3,2,270,0
+Model 02,News story writing,AIUse,3,3,137,0
+Model 02,News story writing,AIUse,4,1,177,0
+Model 02,News story writing,AIUse,4,2,364,0
+Model 02,News story writing,AIUse,4,3,203,0
+Model 02,News story writing,AIUse,5,1,305,0
+Model 02,News story writing,AIUse,5,2,692,0
+Model 02,News story writing,AIUse,5,3,335,0
+Model 02,News story writing,AIControl,1,1,56,0
+Model 02,News story writing,AIControl,1,2,66,0
+Model 02,News story writing,AIControl,1,3,41,0
+Model 02,News story writing,AIControl,2,1,120,0
+Model 02,News story writing,AIControl,2,2,142,0
+Model 02,News story writing,AIControl,2,3,95,0
+Model 02,News story writing,AIControl,3,1,284,0
+Model 02,News story writing,AIControl,3,2,484,0
+Model 02,News story writing,AIControl,3,3,296,0
+Model 02,News story writing,AIControl,4,1,397,0
+Model 02,News story writing,AIControl,4,2,907,0
+Model 02,News story writing,AIControl,4,3,419,0
+Model 02,News story writing,AIControl,5,1,117,0
+Model 02,News story writing,AIControl,5,2,354,0
+Model 02,News story writing,AIControl,5,3,129,0
+Model 03,Song writing,Age,1,1,81,0
+Model 03,Song writing,Age,1,2,382,0
+Model 03,Song writing,Age,1,3,127,0
+Model 03,Song writing,Age,2,1,251,0
+Model 03,Song writing,Age,2,2,816,0
+Model 03,Song writing,Age,2,3,302,0
+Model 03,Song writing,Age,3,1,188,0
+Model 03,Song writing,Age,3,2,508,0
+Model 03,Song writing,Age,3,3,235,0
+Model 03,Song writing,Age,4,1,182,0
+Model 03,Song writing,Age,4,2,421,0
+Model 03,Song writing,Age,4,3,235,0
+Model 03,Song writing,Gender,1,1,380,0
+Model 03,Song writing,Gender,1,2,1155,0
+Model 03,Song writing,Gender,1,3,459,0
+Model 03,Song writing,Gender,2,1,322,0
+Model 03,Song writing,Gender,2,2,972,0
+Model 03,Song writing,Gender,2,3,440,0
+Model 03,Song writing,Education,1,1,273,0
+Model 03,Song writing,Education,1,2,1070,0
+Model 03,Song writing,Education,1,3,384,0
+Model 03,Song writing,Education,2,1,230,0
+Model 03,Song writing,Education,2,2,640,0
+Model 03,Song writing,Education,2,3,270,0
+Model 03,Song writing,Education,3,1,199,0
+Model 03,Song writing,Education,3,2,417,0
+Model 03,Song writing,Education,3,3,245,0
+Model 03,Song writing,Income,1,1,200,0
+Model 03,Song writing,Income,1,2,480,0
+Model 03,Song writing,Income,1,3,242,0
+Model 03,Song writing,Income,2,1,344,0
+Model 03,Song writing,Income,2,2,1108,0
+Model 03,Song writing,Income,2,3,457,0
+Model 03,Song writing,Income,3,1,158,0
+Model 03,Song writing,Income,3,2,539,0
+Model 03,Song writing,Income,3,3,200,0
+Model 03,Song writing,Race,1,1,349,0
+Model 03,Song writing,Race,1,2,1335,0
+Model 03,Song writing,Race,1,3,527,0
+Model 03,Song writing,Race,2,1,110,0
+Model 03,Song writing,Race,2,2,182,0
+Model 03,Song writing,Race,2,3,114,0
+Model 03,Song writing,Race,3,1,125,0
+Model 03,Song writing,Race,3,2,303,0
+Model 03,Song writing,Race,3,3,141,0
+Model 03,Song writing,Race,4,1,20,0
+Model 03,Song writing,Race,4,2,104,0
+Model 03,Song writing,Race,4,3,23,0
+Model 03,Song writing,Race,5,1,98,0
+Model 03,Song writing,Race,5,2,203,0
+Model 03,Song writing,Race,5,3,94,0
+Model 03,Song writing,Ideology,1,1,65,0
+Model 03,Song writing,Ideology,1,2,178,0
+Model 03,Song writing,Ideology,1,3,88,0
+Model 03,Song writing,Ideology,2,1,187,0
+Model 03,Song writing,Ideology,2,2,465,0
+Model 03,Song writing,Ideology,2,3,243,0
+Model 03,Song writing,Ideology,3,1,311,0
+Model 03,Song writing,Ideology,3,2,741,0
+Model 03,Song writing,Ideology,3,3,369,0
+Model 03,Song writing,Ideology,4,1,114,0
+Model 03,Song writing,Ideology,4,2,490,0
+Model 03,Song writing,Ideology,4,3,153,0
+Model 03,Song writing,Ideology,5,1,25,0
+Model 03,Song writing,Ideology,5,2,253,0
+Model 03,Song writing,Ideology,5,3,46,0
+Model 03,Song writing,Party,1,1,364,0
+Model 03,Song writing,Party,1,2,927,0
+Model 03,Song writing,Party,1,3,451,0
+Model 03,Song writing,Party,2,1,338,0
+Model 03,Song writing,Party,2,2,1200,0
+Model 03,Song writing,Party,2,3,448,0
+Model 03,Song writing,AIHeard,1,1,322,0
+Model 03,Song writing,AIHeard,1,2,1096,0
+Model 03,Song writing,AIHeard,1,3,399,0
+Model 03,Song writing,AIHeard,2,1,366,0
+Model 03,Song writing,AIHeard,2,2,1004,0
+Model 03,Song writing,AIHeard,2,3,467,0
+Model 03,Song writing,AIHeard,3,1,14,0
+Model 03,Song writing,AIHeard,3,2,27,0
+Model 03,Song writing,AIHeard,3,3,33,0
+Model 03,Song writing,Concern,1,1,112,0
+Model 03,Song writing,Concern,1,2,231,0
+Model 03,Song writing,Concern,1,3,116,0
+Model 03,Song writing,Concern,2,1,297,0
+Model 03,Song writing,Concern,2,2,1120,0
+Model 03,Song writing,Concern,2,3,406,0
+Model 03,Song writing,Concern,3,1,293,0
+Model 03,Song writing,Concern,3,2,776,0
+Model 03,Song writing,Concern,3,3,377,0
+Model 03,Song writing,AIUse,1,1,54,0
+Model 03,Song writing,AIUse,1,2,106,0
+Model 03,Song writing,AIUse,1,3,40,0
+Model 03,Song writing,AIUse,2,1,159,0
+Model 03,Song writing,AIUse,2,2,646,0
+Model 03,Song writing,AIUse,2,3,212,0
+Model 03,Song writing,AIUse,3,1,111,0
+Model 03,Song writing,AIUse,3,2,280,0
+Model 03,Song writing,AIUse,3,3,141,0
+Model 03,Song writing,AIUse,4,1,122,0
+Model 03,Song writing,AIUse,4,2,416,0
+Model 03,Song writing,AIUse,4,3,168,0
+Model 03,Song writing,AIUse,5,1,256,0
+Model 03,Song writing,AIUse,5,2,679,0
+Model 03,Song writing,AIUse,5,3,338,0
+Model 03,Song writing,AIControl,1,1,42,0
+Model 03,Song writing,AIControl,1,2,76,0
+Model 03,Song writing,AIControl,1,3,35,0
+Model 03,Song writing,AIControl,2,1,84,0
+Model 03,Song writing,AIControl,2,2,170,0
+Model 03,Song writing,AIControl,2,3,84,0
+Model 03,Song writing,AIControl,3,1,183,0
+Model 03,Song writing,AIControl,3,2,569,0
+Model 03,Song writing,AIControl,3,3,283,0
+Model 03,Song writing,AIControl,4,1,287,0
+Model 03,Song writing,AIControl,4,2,978,0
+Model 03,Song writing,AIControl,4,3,366,0
+Model 03,Song writing,AIControl,5,1,106,0
+Model 03,Song writing,AIControl,5,2,334,0
+Model 03,Song writing,AIControl,5,3,131,0
+Model 04,Medical care,Age,1,1,74,0
+Model 04,Medical care,Age,1,2,83,0
+Model 04,Medical care,Age,1,3,63,0
+Model 04,Medical care,Age,1,4,40,0
+Model 04,Medical care,Age,1,5,26,0
+Model 04,Medical care,Age,2,1,147,0
+Model 04,Medical care,Age,2,2,293,0
+Model 04,Medical care,Age,2,3,180,0
+Model 04,Medical care,Age,2,4,85,0
+Model 04,Medical care,Age,2,5,67,0
+Model 04,Medical care,Age,3,1,102,0
+Model 04,Medical care,Age,3,2,177,0
+Model 04,Medical care,Age,3,3,127,0
+Model 04,Medical care,Age,3,4,54,0
+Model 04,Medical care,Age,3,5,46,0
+Model 04,Medical care,Age,4,1,105,0
+Model 04,Medical care,Age,4,2,178,0
+Model 04,Medical care,Age,4,3,107,0
+Model 04,Medical care,Age,4,4,48,0
+Model 04,Medical care,Age,4,5,37,0
+Model 04,Medical care,Gender,1,1,302,0
+Model 04,Medical care,Gender,1,2,422,0
+Model 04,Medical care,Gender,1,3,227,0
+Model 04,Medical care,Gender,1,4,96,0
+Model 04,Medical care,Gender,1,5,75,0
+Model 04,Medical care,Gender,2,1,126,0
+Model 04,Medical care,Gender,2,2,309,0
+Model 04,Medical care,Gender,2,3,250,0
+Model 04,Medical care,Gender,2,4,131,0
+Model 04,Medical care,Gender,2,5,101,0
+Model 04,Medical care,Education,1,1,223,0
+Model 04,Medical care,Education,1,2,382,0
+Model 04,Medical care,Education,1,3,202,0
+Model 04,Medical care,Education,1,4,95,0
+Model 04,Medical care,Education,1,5,49,0
+Model 04,Medical care,Education,2,1,125,0
+Model 04,Medical care,Education,2,2,203,0
+Model 04,Medical care,Education,2,3,154,0
+Model 04,Medical care,Education,2,4,77,0
+Model 04,Medical care,Education,2,5,73,0
+Model 04,Medical care,Education,3,1,80,0
+Model 04,Medical care,Education,3,2,146,0
+Model 04,Medical care,Education,3,3,121,0
+Model 04,Medical care,Education,3,4,55,0
+Model 04,Medical care,Education,3,5,54,0
+Model 04,Medical care,Income,1,1,96,0
+Model 04,Medical care,Income,1,2,139,0
+Model 04,Medical care,Income,1,3,138,0
+Model 04,Medical care,Income,1,4,71,0
+Model 04,Medical care,Income,1,5,51,0
+Model 04,Medical care,Income,2,1,205,0
+Model 04,Medical care,Income,2,2,389,0
+Model 04,Medical care,Income,2,3,237,0
+Model 04,Medical care,Income,2,4,109,0
+Model 04,Medical care,Income,2,5,102,0
+Model 04,Medical care,Income,3,1,127,0
+Model 04,Medical care,Income,3,2,203,0
+Model 04,Medical care,Income,3,3,102,0
+Model 04,Medical care,Income,3,4,47,0
+Model 04,Medical care,Income,3,5,23,0
+Model 04,Medical care,Race,1,1,217,0
+Model 04,Medical care,Race,1,2,411,0
+Model 04,Medical care,Race,1,3,285,0
+Model 04,Medical care,Race,1,4,128,0
+Model 04,Medical care,Race,1,5,117,0
+Model 04,Medical care,Race,2,1,47,0
+Model 04,Medical care,Race,2,2,72,0
+Model 04,Medical care,Race,2,3,64,0
+Model 04,Medical care,Race,2,4,26,0
+Model 04,Medical care,Race,2,5,14,0
+Model 04,Medical care,Race,3,1,85,0
+Model 04,Medical care,Race,3,2,115,0
+Model 04,Medical care,Race,3,3,80,0
+Model 04,Medical care,Race,3,4,44,0
+Model 04,Medical care,Race,3,5,26,0
+Model 04,Medical care,Race,4,1,12,0
+Model 04,Medical care,Race,4,2,25,0
+Model 04,Medical care,Race,4,3,11,0
+Model 04,Medical care,Race,4,4,11,0
+Model 04,Medical care,Race,4,5,13,0
+Model 04,Medical care,Race,5,1,67,0
+Model 04,Medical care,Race,5,2,108,0
+Model 04,Medical care,Race,5,3,37,0
+Model 04,Medical care,Race,5,4,18,0
+Model 04,Medical care,Race,5,5,6,1
+Model 04,Medical care,Ideology,1,1,29,0
+Model 04,Medical care,Ideology,1,2,47,0
+Model 04,Medical care,Ideology,1,3,42,0
+Model 04,Medical care,Ideology,1,4,24,0
+Model 04,Medical care,Ideology,1,5,30,0
+Model 04,Medical care,Ideology,2,1,83,0
+Model 04,Medical care,Ideology,2,2,177,0
+Model 04,Medical care,Ideology,2,3,121,0
+Model 04,Medical care,Ideology,2,4,55,0
+Model 04,Medical care,Ideology,2,5,50,0
+Model 04,Medical care,Ideology,3,1,176,0
+Model 04,Medical care,Ideology,3,2,282,0
+Model 04,Medical care,Ideology,3,3,189,0
+Model 04,Medical care,Ideology,3,4,87,0
+Model 04,Medical care,Ideology,3,5,60,0
+Model 04,Medical care,Ideology,4,1,106,0
+Model 04,Medical care,Ideology,4,2,164,0
+Model 04,Medical care,Ideology,4,3,91,0
+Model 04,Medical care,Ideology,4,4,39,0
+Model 04,Medical care,Ideology,4,5,18,0
+Model 04,Medical care,Ideology,5,1,34,0
+Model 04,Medical care,Ideology,5,2,61,0
+Model 04,Medical care,Ideology,5,3,34,0
+Model 04,Medical care,Ideology,5,4,22,0
+Model 04,Medical care,Ideology,5,5,18,0
+Model 04,Medical care,Party,1,1,177,0
+Model 04,Medical care,Party,1,2,331,0
+Model 04,Medical care,Party,1,3,227,0
+Model 04,Medical care,Party,1,4,117,0
+Model 04,Medical care,Party,1,5,110,0
+Model 04,Medical care,Party,2,1,251,0
+Model 04,Medical care,Party,2,2,400,0
+Model 04,Medical care,Party,2,3,250,0
+Model 04,Medical care,Party,2,4,110,0
+Model 04,Medical care,Party,2,5,66,0
+Model 04,Medical care,AIHeard,1,1,279,0
+Model 04,Medical care,AIHeard,1,2,329,0
+Model 04,Medical care,AIHeard,1,3,204,0
+Model 04,Medical care,AIHeard,1,4,81,0
+Model 04,Medical care,AIHeard,1,5,80,0
+Model 04,Medical care,AIHeard,2,1,143,0
+Model 04,Medical care,AIHeard,2,2,390,0
+Model 04,Medical care,AIHeard,2,3,260,0
+Model 04,Medical care,AIHeard,2,4,141,0
+Model 04,Medical care,AIHeard,2,5,91,0
+Model 04,Medical care,AIHeard,3,1,6,1
+Model 04,Medical care,AIHeard,3,2,12,0
+Model 04,Medical care,AIHeard,3,3,13,0
+Model 04,Medical care,AIHeard,3,4,5,1
+Model 04,Medical care,AIHeard,3,5,5,1
+Model 04,Medical care,Concern,1,1,135,0
+Model 04,Medical care,Concern,1,2,97,0
+Model 04,Medical care,Concern,1,3,27,0
+Model 04,Medical care,Concern,1,4,8,1
+Model 04,Medical care,Concern,1,5,4,1
+Model 04,Medical care,Concern,2,1,95,0
+Model 04,Medical care,Concern,2,2,312,0
+Model 04,Medical care,Concern,2,3,241,0
+Model 04,Medical care,Concern,2,4,157,0
+Model 04,Medical care,Concern,2,5,155,0
+Model 04,Medical care,Concern,3,1,198,0
+Model 04,Medical care,Concern,3,2,322,0
+Model 04,Medical care,Concern,3,3,209,0
+Model 04,Medical care,Concern,3,4,62,0
+Model 04,Medical care,Concern,3,5,17,0
+Model 04,Medical care,AIUse,1,1,51,0
+Model 04,Medical care,AIUse,1,2,33,0
+Model 04,Medical care,AIUse,1,3,19,0
+Model 04,Medical care,AIUse,1,4,9,1
+Model 04,Medical care,AIUse,1,5,7,1
+Model 04,Medical care,AIUse,2,1,141,0
+Model 04,Medical care,AIUse,2,2,195,0
+Model 04,Medical care,AIUse,2,3,115,0
+Model 04,Medical care,AIUse,2,4,43,0
+Model 04,Medical care,AIUse,2,5,36,0
+Model 04,Medical care,AIUse,3,1,67,0
+Model 04,Medical care,AIUse,3,2,120,0
+Model 04,Medical care,AIUse,3,3,76,0
+Model 04,Medical care,AIUse,3,4,29,0
+Model 04,Medical care,AIUse,3,5,14,0
+Model 04,Medical care,AIUse,4,1,69,0
+Model 04,Medical care,AIUse,4,2,151,0
+Model 04,Medical care,AIUse,4,3,90,0
+Model 04,Medical care,AIUse,4,4,52,0
+Model 04,Medical care,AIUse,4,5,16,0
+Model 04,Medical care,AIUse,5,1,100,0
+Model 04,Medical care,AIUse,5,2,232,0
+Model 04,Medical care,AIUse,5,3,177,0
+Model 04,Medical care,AIUse,5,4,94,0
+Model 04,Medical care,AIUse,5,5,103,0
+Model 04,Medical care,AIControl,1,1,37,0
+Model 04,Medical care,AIControl,1,2,17,0
+Model 04,Medical care,AIControl,1,3,23,0
+Model 04,Medical care,AIControl,1,4,5,1
+Model 04,Medical care,AIControl,1,5,4,1
+Model 04,Medical care,AIControl,2,1,46,0
+Model 04,Medical care,AIControl,2,2,56,0
+Model 04,Medical care,AIControl,2,3,46,0
+Model 04,Medical care,AIControl,2,4,20,0
+Model 04,Medical care,AIControl,2,5,8,1
+Model 04,Medical care,AIControl,3,1,120,0
+Model 04,Medical care,AIControl,3,2,233,0
+Model 04,Medical care,AIControl,3,3,136,0
+Model 04,Medical care,AIControl,3,4,65,0
+Model 04,Medical care,AIControl,3,5,34,0
+Model 04,Medical care,AIControl,4,1,154,0
+Model 04,Medical care,AIControl,4,2,321,0
+Model 04,Medical care,AIControl,4,3,199,0
+Model 04,Medical care,AIControl,4,4,109,0
+Model 04,Medical care,AIControl,4,5,77,0
+Model 04,Medical care,AIControl,5,1,71,0
+Model 04,Medical care,AIControl,5,2,104,0
+Model 04,Medical care,AIControl,5,3,73,0
+Model 04,Medical care,AIControl,5,4,28,0
+Model 04,Medical care,AIControl,5,5,53,0
+Model 05,News people get,Age,1,1,9,1
+Model 05,News people get,Age,1,2,37,0
+Model 05,News people get,Age,1,3,68,0
+Model 05,News people get,Age,1,4,103,0
+Model 05,News people get,Age,1,5,85,0
+Model 05,News people get,Age,2,1,20,0
+Model 05,News people get,Age,2,2,74,0
+Model 05,News people get,Age,2,3,204,0
+Model 05,News people get,Age,2,4,217,0
+Model 05,News people get,Age,2,5,207,0
+Model 05,News people get,Age,3,1,13,0
+Model 05,News people get,Age,3,2,58,0
+Model 05,News people get,Age,3,3,154,0
+Model 05,News people get,Age,3,4,174,0
+Model 05,News people get,Age,3,5,145,0
+Model 05,News people get,Age,4,1,9,1
+Model 05,News people get,Age,4,2,39,0
+Model 05,News people get,Age,4,3,149,0
+Model 05,News people get,Age,4,4,150,0
+Model 05,News people get,Age,4,5,145,0
+Model 05,News people get,Gender,1,1,31,0
+Model 05,News people get,Gender,1,2,119,0
+Model 05,News people get,Gender,1,3,296,0
+Model 05,News people get,Gender,1,4,310,0
+Model 05,News people get,Gender,1,5,317,0
+Model 05,News people get,Gender,2,1,20,0
+Model 05,News people get,Gender,2,2,89,0
+Model 05,News people get,Gender,2,3,279,0
+Model 05,News people get,Gender,2,4,334,0
+Model 05,News people get,Gender,2,5,265,0
+Model 05,News people get,Education,1,1,21,0
+Model 05,News people get,Education,1,2,87,0
+Model 05,News people get,Education,1,3,264,0
+Model 05,News people get,Education,1,4,301,0
+Model 05,News people get,Education,1,5,248,0
+Model 05,News people get,Education,2,1,13,0
+Model 05,News people get,Education,2,2,59,0
+Model 05,News people get,Education,2,3,173,0
+Model 05,News people get,Education,2,4,196,0
+Model 05,News people get,Education,2,5,176,0
+Model 05,News people get,Education,3,1,17,0
+Model 05,News people get,Education,3,2,62,0
+Model 05,News people get,Education,3,3,138,0
+Model 05,News people get,Education,3,4,147,0
+Model 05,News people get,Education,3,5,158,0
+Model 05,News people get,Income,1,1,14,0
+Model 05,News people get,Income,1,2,60,0
+Model 05,News people get,Income,1,3,153,0
+Model 05,News people get,Income,1,4,150,0
+Model 05,News people get,Income,1,5,140,0
+Model 05,News people get,Income,2,1,30,0
+Model 05,News people get,Income,2,2,95,0
+Model 05,News people get,Income,2,3,296,0
+Model 05,News people get,Income,2,4,337,0
+Model 05,News people get,Income,2,5,299,0
+Model 05,News people get,Income,3,1,7,1
+Model 05,News people get,Income,3,2,53,0
+Model 05,News people get,Income,3,3,126,0
+Model 05,News people get,Income,3,4,157,0
+Model 05,News people get,Income,3,5,143,0
+Model 05,News people get,Race,1,1,17,0
+Model 05,News people get,Race,1,2,100,0
+Model 05,News people get,Race,1,3,290,0
+Model 05,News people get,Race,1,4,418,0
+Model 05,News people get,Race,1,5,382,0
+Model 05,News people get,Race,2,1,14,0
+Model 05,News people get,Race,2,2,27,0
+Model 05,News people get,Race,2,3,86,0
+Model 05,News people get,Race,2,4,57,0
+Model 05,News people get,Race,2,5,55,0
+Model 05,News people get,Race,3,1,6,1
+Model 05,News people get,Race,3,2,43,0
+Model 05,News people get,Race,3,3,97,0
+Model 05,News people get,Race,3,4,80,0
+Model 05,News people get,Race,3,5,81,0
+Model 05,News people get,Race,4,1,2,1
+Model 05,News people get,Race,4,2,5,1
+Model 05,News people get,Race,4,3,23,0
+Model 05,News people get,Race,4,4,24,0
+Model 05,News people get,Race,4,5,30,0
+Model 05,News people get,Race,5,1,12,0
+Model 05,News people get,Race,5,2,33,0
+Model 05,News people get,Race,5,3,79,0
+Model 05,News people get,Race,5,4,65,0
+Model 05,News people get,Race,5,5,34,0
+Model 05,News people get,Ideology,1,1,6,1
+Model 05,News people get,Ideology,1,2,21,0
+Model 05,News people get,Ideology,1,3,26,0
+Model 05,News people get,Ideology,1,4,54,0
+Model 05,News people get,Ideology,1,5,89,0
+Model 05,News people get,Ideology,2,1,8,1
+Model 05,News people get,Ideology,2,2,41,0
+Model 05,News people get,Ideology,2,3,151,0
+Model 05,News people get,Ideology,2,4,183,0
+Model 05,News people get,Ideology,2,5,147,0
+Model 05,News people get,Ideology,3,1,27,0
+Model 05,News people get,Ideology,3,2,91,0
+Model 05,News people get,Ideology,3,3,263,0
+Model 05,News people get,Ideology,3,4,223,0
+Model 05,News people get,Ideology,3,5,188,0
+Model 05,News people get,Ideology,4,1,9,1
+Model 05,News people get,Ideology,4,2,41,0
+Model 05,News people get,Ideology,4,3,110,0
+Model 05,News people get,Ideology,4,4,135,0
+Model 05,News people get,Ideology,4,5,87,0
+Model 05,News people get,Ideology,5,1,1,1
+Model 05,News people get,Ideology,5,2,14,0
+Model 05,News people get,Ideology,5,3,25,0
+Model 05,News people get,Ideology,5,4,49,0
+Model 05,News people get,Ideology,5,5,71,0
+Model 05,News people get,Party,1,1,26,0
+Model 05,News people get,Party,1,2,91,0
+Model 05,News people get,Party,1,3,252,0
+Model 05,News people get,Party,1,4,300,0
+Model 05,News people get,Party,1,5,306,0
+Model 05,News people get,Party,2,1,25,0
+Model 05,News people get,Party,2,2,117,0
+Model 05,News people get,Party,2,3,323,0
+Model 05,News people get,Party,2,4,344,0
+Model 05,News people get,Party,2,5,276,0
+Model 05,News people get,AIHeard,1,1,32,0
+Model 05,News people get,AIHeard,1,2,94,0
+Model 05,News people get,AIHeard,1,3,257,0
+Model 05,News people get,AIHeard,1,4,294,0
+Model 05,News people get,AIHeard,1,5,311,0
+Model 05,News people get,AIHeard,2,1,18,0
+Model 05,News people get,AIHeard,2,2,107,0
+Model 05,News people get,AIHeard,2,3,299,0
+Model 05,News people get,AIHeard,2,4,347,0
+Model 05,News people get,AIHeard,2,5,258,0
+Model 05,News people get,AIHeard,3,1,1,1
+Model 05,News people get,AIHeard,3,2,7,1
+Model 05,News people get,AIHeard,3,3,19,0
+Model 05,News people get,AIHeard,3,4,3,1
+Model 05,News people get,AIHeard,3,5,13,0
+Model 05,News people get,Concern,1,1,25,0
+Model 05,News people get,Concern,1,2,63,0
+Model 05,News people get,Concern,1,3,77,0
+Model 05,News people get,Concern,1,4,43,0
+Model 05,News people get,Concern,1,5,17,0
+Model 05,News people get,Concern,2,1,8,1
+Model 05,News people get,Concern,2,2,58,0
+Model 05,News people get,Concern,2,3,193,0
+Model 05,News people get,Concern,2,4,354,0
+Model 05,News people get,Concern,2,5,436,0
+Model 05,News people get,Concern,3,1,18,0
+Model 05,News people get,Concern,3,2,87,0
+Model 05,News people get,Concern,3,3,305,0
+Model 05,News people get,Concern,3,4,247,0
+Model 05,News people get,Concern,3,5,129,0
+Model 05,News people get,AIUse,1,1,9,1
+Model 05,News people get,AIUse,1,2,15,0
+Model 05,News people get,AIUse,1,3,31,0
+Model 05,News people get,AIUse,1,4,19,0
+Model 05,News people get,AIUse,1,5,35,0
+Model 05,News people get,AIUse,2,1,13,0
+Model 05,News people get,AIUse,2,2,60,0
+Model 05,News people get,AIUse,2,3,154,0
+Model 05,News people get,AIUse,2,4,188,0
+Model 05,News people get,AIUse,2,5,147,0
+Model 05,News people get,AIUse,3,1,7,1
+Model 05,News people get,AIUse,3,2,32,0
+Model 05,News people get,AIUse,3,3,81,0
+Model 05,News people get,AIUse,3,4,85,0
+Model 05,News people get,AIUse,3,5,75,0
+Model 05,News people get,AIUse,4,1,6,1
+Model 05,News people get,AIUse,4,2,33,0
+Model 05,News people get,AIUse,4,3,115,0
+Model 05,News people get,AIUse,4,4,130,0
+Model 05,News people get,AIUse,4,5,104,0
+Model 05,News people get,AIUse,5,1,16,0
+Model 05,News people get,AIUse,5,2,68,0
+Model 05,News people get,AIUse,5,3,194,0
+Model 05,News people get,AIUse,5,4,222,0
+Model 05,News people get,AIUse,5,5,221,0
+Model 05,News people get,AIControl,1,1,10,0
+Model 05,News people get,AIControl,1,2,14,0
+Model 05,News people get,AIControl,1,3,28,0
+Model 05,News people get,AIControl,1,4,18,0
+Model 05,News people get,AIControl,1,5,17,0
+Model 05,News people get,AIControl,2,1,8,1
+Model 05,News people get,AIControl,2,2,39,0
+Model 05,News people get,AIControl,2,3,75,0
+Model 05,News people get,AIControl,2,4,49,0
+Model 05,News people get,AIControl,2,5,31,0
+Model 05,News people get,AIControl,3,1,10,0
+Model 05,News people get,AIControl,3,2,73,0
+Model 05,News people get,AIControl,3,3,193,0
+Model 05,News people get,AIControl,3,4,178,0
+Model 05,News people get,AIControl,3,5,111,0
+Model 05,News people get,AIControl,4,1,17,0
+Model 05,News people get,AIControl,4,2,70,0
+Model 05,News people get,AIControl,4,3,223,0
+Model 05,News people get,AIControl,4,4,327,0
+Model 05,News people get,AIControl,4,5,272,0
+Model 05,News people get,AIControl,5,1,6,1
+Model 05,News people get,AIControl,5,2,12,0
+Model 05,News people get,AIControl,5,3,56,0
+Model 05,News people get,AIControl,5,4,72,0
+Model 05,News people get,AIControl,5,5,151,0
+Model 06,Arts and entertainment,Age,1,1,23,0
+Model 06,Arts and entertainment,Age,1,2,49,0
+Model 06,Arts and entertainment,Age,1,3,67,0
+Model 06,Arts and entertainment,Age,1,4,88,0
+Model 06,Arts and entertainment,Age,1,5,91,0
+Model 06,Arts and entertainment,Age,2,1,55,0
+Model 06,Arts and entertainment,Age,2,2,123,0
+Model 06,Arts and entertainment,Age,2,3,204,0
+Model 06,Arts and entertainment,Age,2,4,180,0
+Model 06,Arts and entertainment,Age,2,5,168,0
+Model 06,Arts and entertainment,Age,3,1,29,0
+Model 06,Arts and entertainment,Age,3,2,114,0
+Model 06,Arts and entertainment,Age,3,3,174,0
+Model 06,Arts and entertainment,Age,3,4,131,0
+Model 06,Arts and entertainment,Age,3,5,82,0
+Model 06,Arts and entertainment,Age,4,1,26,0
+Model 06,Arts and entertainment,Age,4,2,97,0
+Model 06,Arts and entertainment,Age,4,3,160,0
+Model 06,Arts and entertainment,Age,4,4,130,0
+Model 06,Arts and entertainment,Age,4,5,53,0
+Model 06,Arts and entertainment,Gender,1,1,77,0
+Model 06,Arts and entertainment,Gender,1,2,222,0
+Model 06,Arts and entertainment,Gender,1,3,291,0
+Model 06,Arts and entertainment,Gender,1,4,256,0
+Model 06,Arts and entertainment,Gender,1,5,218,0
+Model 06,Arts and entertainment,Gender,2,1,56,0
+Model 06,Arts and entertainment,Gender,2,2,161,0
+Model 06,Arts and entertainment,Gender,2,3,314,0
+Model 06,Arts and entertainment,Gender,2,4,273,0
+Model 06,Arts and entertainment,Gender,2,5,176,0
+Model 06,Arts and entertainment,Education,1,1,52,0
+Model 06,Arts and entertainment,Education,1,2,181,0
+Model 06,Arts and entertainment,Education,1,3,261,0
+Model 06,Arts and entertainment,Education,1,4,257,0
+Model 06,Arts and entertainment,Education,1,5,175,0
+Model 06,Arts and entertainment,Education,2,1,37,0
+Model 06,Arts and entertainment,Education,2,2,110,0
+Model 06,Arts and entertainment,Education,2,3,176,0
+Model 06,Arts and entertainment,Education,2,4,158,0
+Model 06,Arts and entertainment,Education,2,5,128,0
+Model 06,Arts and entertainment,Education,3,1,44,0
+Model 06,Arts and entertainment,Education,3,2,92,0
+Model 06,Arts and entertainment,Education,3,3,168,0
+Model 06,Arts and entertainment,Education,3,4,114,0
+Model 06,Arts and entertainment,Education,3,5,91,0
+Model 06,Arts and entertainment,Income,1,1,45,0
+Model 06,Arts and entertainment,Income,1,2,74,0
+Model 06,Arts and entertainment,Income,1,3,164,0
+Model 06,Arts and entertainment,Income,1,4,111,0
+Model 06,Arts and entertainment,Income,1,5,116,0
+Model 06,Arts and entertainment,Income,2,1,71,0
+Model 06,Arts and entertainment,Income,2,2,201,0
+Model 06,Arts and entertainment,Income,2,3,287,0
+Model 06,Arts and entertainment,Income,2,4,282,0
+Model 06,Arts and entertainment,Income,2,5,199,0
+Model 06,Arts and entertainment,Income,3,1,17,0
+Model 06,Arts and entertainment,Income,3,2,108,0
+Model 06,Arts and entertainment,Income,3,3,154,0
+Model 06,Arts and entertainment,Income,3,4,136,0
+Model 06,Arts and entertainment,Income,3,5,79,0
+Model 06,Arts and entertainment,Race,1,1,62,0
+Model 06,Arts and entertainment,Race,1,2,214,0
+Model 06,Arts and entertainment,Race,1,3,349,0
+Model 06,Arts and entertainment,Race,1,4,345,0
+Model 06,Arts and entertainment,Race,1,5,226,0
+Model 06,Arts and entertainment,Race,2,1,22,0
+Model 06,Arts and entertainment,Race,2,2,46,0
+Model 06,Arts and entertainment,Race,2,3,72,0
+Model 06,Arts and entertainment,Race,2,4,53,0
+Model 06,Arts and entertainment,Race,2,5,41,0
+Model 06,Arts and entertainment,Race,3,1,26,0
+Model 06,Arts and entertainment,Race,3,2,49,0
+Model 06,Arts and entertainment,Race,3,3,82,0
+Model 06,Arts and entertainment,Race,3,4,72,0
+Model 06,Arts and entertainment,Race,3,5,70,0
+Model 06,Arts and entertainment,Race,4,1,2,1
+Model 06,Arts and entertainment,Race,4,2,11,0
+Model 06,Arts and entertainment,Race,4,3,33,0
+Model 06,Arts and entertainment,Race,4,4,14,0
+Model 06,Arts and entertainment,Race,4,5,24,0
+Model 06,Arts and entertainment,Race,5,1,21,0
+Model 06,Arts and entertainment,Race,5,2,63,0
+Model 06,Arts and entertainment,Race,5,3,69,0
+Model 06,Arts and entertainment,Race,5,4,45,0
+Model 06,Arts and entertainment,Race,5,5,33,0
+Model 06,Arts and entertainment,Ideology,1,1,14,0
+Model 06,Arts and entertainment,Ideology,1,2,18,0
+Model 06,Arts and entertainment,Ideology,1,3,54,0
+Model 06,Arts and entertainment,Ideology,1,4,51,0
+Model 06,Arts and entertainment,Ideology,1,5,54,0
+Model 06,Arts and entertainment,Ideology,2,1,24,0
+Model 06,Arts and entertainment,Ideology,2,2,107,0
+Model 06,Arts and entertainment,Ideology,2,3,163,0
+Model 06,Arts and entertainment,Ideology,2,4,123,0
+Model 06,Arts and entertainment,Ideology,2,5,88,0
+Model 06,Arts and entertainment,Ideology,3,1,60,0
+Model 06,Arts and entertainment,Ideology,3,2,166,0
+Model 06,Arts and entertainment,Ideology,3,3,260,0
+Model 06,Arts and entertainment,Ideology,3,4,199,0
+Model 06,Arts and entertainment,Ideology,3,5,115,0
+Model 06,Arts and entertainment,Ideology,4,1,27,0
+Model 06,Arts and entertainment,Ideology,4,2,78,0
+Model 06,Arts and entertainment,Ideology,4,3,101,0
+Model 06,Arts and entertainment,Ideology,4,4,113,0
+Model 06,Arts and entertainment,Ideology,4,5,64,0
+Model 06,Arts and entertainment,Ideology,5,1,8,1
+Model 06,Arts and entertainment,Ideology,5,2,14,0
+Model 06,Arts and entertainment,Ideology,5,3,27,0
+Model 06,Arts and entertainment,Ideology,5,4,43,0
+Model 06,Arts and entertainment,Ideology,5,5,73,0
+Model 06,Arts and entertainment,Party,1,1,62,0
+Model 06,Arts and entertainment,Party,1,2,180,0
+Model 06,Arts and entertainment,Party,1,3,300,0
+Model 06,Arts and entertainment,Party,1,4,239,0
+Model 06,Arts and entertainment,Party,1,5,186,0
+Model 06,Arts and entertainment,Party,2,1,71,0
+Model 06,Arts and entertainment,Party,2,2,203,0
+Model 06,Arts and entertainment,Party,2,3,305,0
+Model 06,Arts and entertainment,Party,2,4,290,0
+Model 06,Arts and entertainment,Party,2,5,208,0
+Model 06,Arts and entertainment,AIHeard,1,1,77,0
+Model 06,Arts and entertainment,AIHeard,1,2,179,0
+Model 06,Arts and entertainment,AIHeard,1,3,256,0
+Model 06,Arts and entertainment,AIHeard,1,4,247,0
+Model 06,Arts and entertainment,AIHeard,1,5,235,0
+Model 06,Arts and entertainment,AIHeard,2,1,49,0
+Model 06,Arts and entertainment,AIHeard,2,2,200,0
+Model 06,Arts and entertainment,AIHeard,2,3,334,0
+Model 06,Arts and entertainment,AIHeard,2,4,275,0
+Model 06,Arts and entertainment,AIHeard,2,5,149,0
+Model 06,Arts and entertainment,AIHeard,3,1,7,1
+Model 06,Arts and entertainment,AIHeard,3,2,4,1
+Model 06,Arts and entertainment,AIHeard,3,3,15,0
+Model 06,Arts and entertainment,AIHeard,3,4,7,1
+Model 06,Arts and entertainment,AIHeard,3,5,10,0
+Model 06,Arts and entertainment,Concern,1,1,53,0
+Model 06,Arts and entertainment,Concern,1,2,73,0
+Model 06,Arts and entertainment,Concern,1,3,79,0
+Model 06,Arts and entertainment,Concern,1,4,23,0
+Model 06,Arts and entertainment,Concern,1,5,13,0
+Model 06,Arts and entertainment,Concern,2,1,27,0
+Model 06,Arts and entertainment,Concern,2,2,123,0
+Model 06,Arts and entertainment,Concern,2,3,251,0
+Model 06,Arts and entertainment,Concern,2,4,303,0
+Model 06,Arts and entertainment,Concern,2,5,306,0
+Model 06,Arts and entertainment,Concern,3,1,53,0
+Model 06,Arts and entertainment,Concern,3,2,187,0
+Model 06,Arts and entertainment,Concern,3,3,275,0
+Model 06,Arts and entertainment,Concern,3,4,203,0
+Model 06,Arts and entertainment,Concern,3,5,75,0
+Model 06,Arts and entertainment,AIUse,1,1,22,0
+Model 06,Arts and entertainment,AIUse,1,2,17,0
+Model 06,Arts and entertainment,AIUse,1,3,25,0
+Model 06,Arts and entertainment,AIUse,1,4,18,0
+Model 06,Arts and entertainment,AIUse,1,5,26,0
+Model 06,Arts and entertainment,AIUse,2,1,37,0
+Model 06,Arts and entertainment,AIUse,2,2,116,0
+Model 06,Arts and entertainment,AIUse,2,3,159,0
+Model 06,Arts and entertainment,AIUse,2,4,155,0
+Model 06,Arts and entertainment,AIUse,2,5,106,0
+Model 06,Arts and entertainment,AIUse,3,1,15,0
+Model 06,Arts and entertainment,AIUse,3,2,56,0
+Model 06,Arts and entertainment,AIUse,3,3,76,0
+Model 06,Arts and entertainment,AIUse,3,4,77,0
+Model 06,Arts and entertainment,AIUse,3,5,44,0
+Model 06,Arts and entertainment,AIUse,4,1,19,0
+Model 06,Arts and entertainment,AIUse,4,2,78,0
+Model 06,Arts and entertainment,AIUse,4,3,126,0
+Model 06,Arts and entertainment,AIUse,4,4,106,0
+Model 06,Arts and entertainment,AIUse,4,5,57,0
+Model 06,Arts and entertainment,AIUse,5,1,40,0
+Model 06,Arts and entertainment,AIUse,5,2,116,0
+Model 06,Arts and entertainment,AIUse,5,3,219,0
+Model 06,Arts and entertainment,AIUse,5,4,173,0
+Model 06,Arts and entertainment,AIUse,5,5,161,0
+Model 06,Arts and entertainment,AIControl,1,1,24,0
+Model 06,Arts and entertainment,AIControl,1,2,15,0
+Model 06,Arts and entertainment,AIControl,1,3,21,0
+Model 06,Arts and entertainment,AIControl,1,4,19,0
+Model 06,Arts and entertainment,AIControl,1,5,10,0
+Model 06,Arts and entertainment,AIControl,2,1,20,0
+Model 06,Arts and entertainment,AIControl,2,2,51,0
+Model 06,Arts and entertainment,AIControl,2,3,67,0
+Model 06,Arts and entertainment,AIControl,2,4,37,0
+Model 06,Arts and entertainment,AIControl,2,5,26,0
+Model 06,Arts and entertainment,AIControl,3,1,25,0
+Model 06,Arts and entertainment,AIControl,3,2,123,0
+Model 06,Arts and entertainment,AIControl,3,3,193,0
+Model 06,Arts and entertainment,AIControl,3,4,132,0
+Model 06,Arts and entertainment,AIControl,3,5,86,0
+Model 06,Arts and entertainment,AIControl,4,1,43,0
+Model 06,Arts and entertainment,AIControl,4,2,152,0
+Model 06,Arts and entertainment,AIControl,4,3,264,0
+Model 06,Arts and entertainment,AIControl,4,4,270,0
+Model 06,Arts and entertainment,AIControl,4,5,189,0
+Model 06,Arts and entertainment,AIControl,5,1,21,0
+Model 06,Arts and entertainment,AIControl,5,2,42,0
+Model 06,Arts and entertainment,AIControl,5,3,60,0
+Model 06,Arts and entertainment,AIControl,5,4,71,0
+Model 06,Arts and entertainment,AIControl,5,5,83,0
+Model 07,Medical doctors,Age,1,1,29,0
+Model 07,Medical doctors,Age,1,2,53,0
+Model 07,Medical doctors,Age,1,3,192,0
+Model 07,Medical doctors,Age,2,1,64,0
+Model 07,Medical doctors,Age,2,2,246,0
+Model 07,Medical doctors,Age,2,3,446,0
+Model 07,Medical doctors,Age,3,1,36,0
+Model 07,Medical doctors,Age,3,2,192,0
+Model 07,Medical doctors,Age,3,3,252,0
+Model 07,Medical doctors,Age,4,1,60,0
+Model 07,Medical doctors,Age,4,2,139,0
+Model 07,Medical doctors,Age,4,3,248,0
+Model 07,Medical doctors,Gender,1,1,119,0
+Model 07,Medical doctors,Gender,1,2,313,0
+Model 07,Medical doctors,Gender,1,3,638,0
+Model 07,Medical doctors,Gender,2,1,70,0
+Model 07,Medical doctors,Gender,2,2,317,0
+Model 07,Medical doctors,Gender,2,3,500,0
+Model 07,Medical doctors,Education,1,1,82,0
+Model 07,Medical doctors,Education,1,2,238,0
+Model 07,Medical doctors,Education,1,3,600,0
+Model 07,Medical doctors,Education,2,1,54,0
+Model 07,Medical doctors,Education,2,2,213,0
+Model 07,Medical doctors,Education,2,3,339,0
+Model 07,Medical doctors,Education,3,1,53,0
+Model 07,Medical doctors,Education,3,2,179,0
+Model 07,Medical doctors,Education,3,3,199,0
+Model 07,Medical doctors,Income,1,1,58,0
+Model 07,Medical doctors,Income,1,2,189,0
+Model 07,Medical doctors,Income,1,3,217,0
+Model 07,Medical doctors,Income,2,1,88,0
+Model 07,Medical doctors,Income,2,2,307,0
+Model 07,Medical doctors,Income,2,3,604,0
+Model 07,Medical doctors,Income,3,1,43,0
+Model 07,Medical doctors,Income,3,2,134,0
+Model 07,Medical doctors,Income,3,3,317,0
+Model 07,Medical doctors,Race,1,1,83,0
+Model 07,Medical doctors,Race,1,2,367,0
+Model 07,Medical doctors,Race,1,3,670,0
+Model 07,Medical doctors,Race,2,1,45,0
+Model 07,Medical doctors,Race,2,2,68,0
+Model 07,Medical doctors,Race,2,3,104,0
+Model 07,Medical doctors,Race,3,1,38,0
+Model 07,Medical doctors,Race,3,2,113,0
+Model 07,Medical doctors,Race,3,3,174,0
+Model 07,Medical doctors,Race,4,1,6,1
+Model 07,Medical doctors,Race,4,2,26,0
+Model 07,Medical doctors,Race,4,3,40,0
+Model 07,Medical doctors,Race,5,1,17,0
+Model 07,Medical doctors,Race,5,2,56,0
+Model 07,Medical doctors,Race,5,3,150,0
+Model 07,Medical doctors,Ideology,1,1,14,0
+Model 07,Medical doctors,Ideology,1,2,74,0
+Model 07,Medical doctors,Ideology,1,3,72,0
+Model 07,Medical doctors,Ideology,2,1,40,0
+Model 07,Medical doctors,Ideology,2,2,184,0
+Model 07,Medical doctors,Ideology,2,3,237,0
+Model 07,Medical doctors,Ideology,3,1,80,0
+Model 07,Medical doctors,Ideology,3,2,249,0
+Model 07,Medical doctors,Ideology,3,3,446,0
+Model 07,Medical doctors,Ideology,4,1,40,0
+Model 07,Medical doctors,Ideology,4,2,84,0
+Model 07,Medical doctors,Ideology,4,3,269,0
+Model 07,Medical doctors,Ideology,5,1,15,0
+Model 07,Medical doctors,Ideology,5,2,39,0
+Model 07,Medical doctors,Ideology,5,3,114,0
+Model 07,Medical doctors,Party,1,1,70,0
+Model 07,Medical doctors,Party,1,2,364,0
+Model 07,Medical doctors,Party,1,3,486,0
+Model 07,Medical doctors,Party,2,1,119,0
+Model 07,Medical doctors,Party,2,2,266,0
+Model 07,Medical doctors,Party,2,3,652,0
+Model 07,Medical doctors,AIHeard,1,1,95,0
+Model 07,Medical doctors,AIHeard,1,2,276,0
+Model 07,Medical doctors,AIHeard,1,3,563,0
+Model 07,Medical doctors,AIHeard,2,1,86,0
+Model 07,Medical doctors,AIHeard,2,2,335,0
+Model 07,Medical doctors,AIHeard,2,3,554,0
+Model 07,Medical doctors,AIHeard,3,1,8,1
+Model 07,Medical doctors,AIHeard,3,2,19,0
+Model 07,Medical doctors,AIHeard,3,3,21,0
+Model 07,Medical doctors,Concern,1,1,56,0
+Model 07,Medical doctors,Concern,1,2,44,0
+Model 07,Medical doctors,Concern,1,3,164,0
+Model 07,Medical doctors,Concern,2,1,51,0
+Model 07,Medical doctors,Concern,2,2,409,0
+Model 07,Medical doctors,Concern,2,3,465,0
+Model 07,Medical doctors,Concern,3,1,82,0
+Model 07,Medical doctors,Concern,3,2,177,0
+Model 07,Medical doctors,Concern,3,3,509,0
+Model 07,Medical doctors,AIUse,1,1,21,0
+Model 07,Medical doctors,AIUse,1,2,36,0
+Model 07,Medical doctors,AIUse,1,3,61,0
+Model 07,Medical doctors,AIUse,2,1,39,0
+Model 07,Medical doctors,AIUse,2,2,136,0
+Model 07,Medical doctors,AIUse,2,3,330,0
+Model 07,Medical doctors,AIUse,3,1,30,0
+Model 07,Medical doctors,AIUse,3,2,71,0
+Model 07,Medical doctors,AIUse,3,3,192,0
+Model 07,Medical doctors,AIUse,4,1,38,0
+Model 07,Medical doctors,AIUse,4,2,118,0
+Model 07,Medical doctors,AIUse,4,3,207,0
+Model 07,Medical doctors,AIUse,5,1,61,0
+Model 07,Medical doctors,AIUse,5,2,269,0
+Model 07,Medical doctors,AIUse,5,3,348,0
+Model 07,Medical doctors,AIControl,1,1,17,0
+Model 07,Medical doctors,AIControl,1,2,20,0
+Model 07,Medical doctors,AIControl,1,3,47,0
+Model 07,Medical doctors,AIControl,2,1,24,0
+Model 07,Medical doctors,AIControl,2,2,42,0
+Model 07,Medical doctors,AIControl,2,3,105,0
+Model 07,Medical doctors,AIControl,3,1,57,0
+Model 07,Medical doctors,AIControl,3,2,152,0
+Model 07,Medical doctors,AIControl,3,3,341,0
+Model 07,Medical doctors,AIControl,4,1,69,0
+Model 07,Medical doctors,AIControl,4,2,278,0
+Model 07,Medical doctors,AIControl,4,3,490,0
+Model 07,Medical doctors,AIControl,5,1,22,0
+Model 07,Medical doctors,AIControl,5,2,138,0
+Model 07,Medical doctors,AIControl,5,3,155,0
+Model 08,Journalists,Age,1,1,17,0
+Model 08,Journalists,Age,1,2,208,0
+Model 08,Journalists,Age,1,3,70,0
+Model 08,Journalists,Age,2,1,31,0
+Model 08,Journalists,Age,2,2,545,0
+Model 08,Journalists,Age,2,3,132,0
+Model 08,Journalists,Age,3,1,20,0
+Model 08,Journalists,Age,3,2,401,0
+Model 08,Journalists,Age,3,3,95,0
+Model 08,Journalists,Age,4,1,21,0
+Model 08,Journalists,Age,4,2,328,0
+Model 08,Journalists,Age,4,3,103,0
+Model 08,Journalists,Gender,1,1,47,0
+Model 08,Journalists,Gender,1,2,760,0
+Model 08,Journalists,Gender,1,3,229,0
+Model 08,Journalists,Gender,2,1,42,0
+Model 08,Journalists,Gender,2,2,722,0
+Model 08,Journalists,Gender,2,3,171,0
+Model 08,Journalists,Education,1,1,29,0
+Model 08,Journalists,Education,1,2,690,0
+Model 08,Journalists,Education,1,3,171,0
+Model 08,Journalists,Education,2,1,23,0
+Model 08,Journalists,Education,2,2,454,0
+Model 08,Journalists,Education,2,3,115,0
+Model 08,Journalists,Education,3,1,37,0
+Model 08,Journalists,Education,3,2,338,0
+Model 08,Journalists,Education,3,3,114,0
+Model 08,Journalists,Income,1,1,36,0
+Model 08,Journalists,Income,1,2,344,0
+Model 08,Journalists,Income,1,3,117,0
+Model 08,Journalists,Income,2,1,41,0
+Model 08,Journalists,Income,2,2,758,0
+Model 08,Journalists,Income,2,3,194,0
+Model 08,Journalists,Income,3,1,12,0
+Model 08,Journalists,Income,3,2,380,0
+Model 08,Journalists,Income,3,3,89,0
+Model 08,Journalists,Race,1,1,38,0
+Model 08,Journalists,Race,1,2,891,0
+Model 08,Journalists,Race,1,3,236,0
+Model 08,Journalists,Race,2,1,19,0
+Model 08,Journalists,Race,2,2,159,0
+Model 08,Journalists,Race,2,3,44,0
+Model 08,Journalists,Race,3,1,18,0
+Model 08,Journalists,Race,3,2,212,0
+Model 08,Journalists,Race,3,3,56,0
+Model 08,Journalists,Race,4,1,2,1
+Model 08,Journalists,Race,4,2,66,0
+Model 08,Journalists,Race,4,3,12,0
+Model 08,Journalists,Race,5,1,12,0
+Model 08,Journalists,Race,5,2,154,0
+Model 08,Journalists,Race,5,3,52,0
+Model 08,Journalists,Ideology,1,1,6,1
+Model 08,Journalists,Ideology,1,2,151,0
+Model 08,Journalists,Ideology,1,3,30,0
+Model 08,Journalists,Ideology,2,1,19,0
+Model 08,Journalists,Ideology,2,2,393,0
+Model 08,Journalists,Ideology,2,3,94,0
+Model 08,Journalists,Ideology,3,1,45,0
+Model 08,Journalists,Ideology,3,2,551,0
+Model 08,Journalists,Ideology,3,3,168,0
+Model 08,Journalists,Ideology,4,1,16,0
+Model 08,Journalists,Ideology,4,2,268,0
+Model 08,Journalists,Ideology,4,3,75,0
+Model 08,Journalists,Ideology,5,1,3,1
+Model 08,Journalists,Ideology,5,2,119,0
+Model 08,Journalists,Ideology,5,3,33,0
+Model 08,Journalists,Party,1,1,36,0
+Model 08,Journalists,Party,1,2,726,0
+Model 08,Journalists,Party,1,3,176,0
+Model 08,Journalists,Party,2,1,53,0
+Model 08,Journalists,Party,2,2,756,0
+Model 08,Journalists,Party,2,3,224,0
+Model 08,Journalists,AIHeard,1,1,44,0
+Model 08,Journalists,AIHeard,1,2,737,0
+Model 08,Journalists,AIHeard,1,3,179,0
+Model 08,Journalists,AIHeard,2,1,40,0
+Model 08,Journalists,AIHeard,2,2,725,0
+Model 08,Journalists,AIHeard,2,3,207,0
+Model 08,Journalists,AIHeard,3,1,5,1
+Model 08,Journalists,AIHeard,3,2,20,0
+Model 08,Journalists,AIHeard,3,3,14,0
+Model 08,Journalists,Concern,1,1,22,0
+Model 08,Journalists,Concern,1,2,130,0
+Model 08,Journalists,Concern,1,3,84,0
+Model 08,Journalists,Concern,2,1,28,0
+Model 08,Journalists,Concern,2,2,825,0
+Model 08,Journalists,Concern,2,3,137,0
+Model 08,Journalists,Concern,3,1,39,0
+Model 08,Journalists,Concern,3,2,527,0
+Model 08,Journalists,Concern,3,3,179,0
+Model 08,Journalists,AIUse,1,1,7,1
+Model 08,Journalists,AIUse,1,2,70,0
+Model 08,Journalists,AIUse,1,3,22,0
+Model 08,Journalists,AIUse,2,1,21,0
+Model 08,Journalists,AIUse,2,2,424,0
+Model 08,Journalists,AIUse,2,3,104,0
+Model 08,Journalists,AIUse,3,1,21,0
+Model 08,Journalists,AIUse,3,2,190,0
+Model 08,Journalists,AIUse,3,3,45,0
+Model 08,Journalists,AIUse,4,1,9,1
+Model 08,Journalists,AIUse,4,2,292,0
+Model 08,Journalists,AIUse,4,3,74,0
+Model 08,Journalists,AIUse,5,1,31,0
+Model 08,Journalists,AIUse,5,2,506,0
+Model 08,Journalists,AIUse,5,3,155,0
+Model 08,Journalists,AIControl,1,1,15,0
+Model 08,Journalists,AIControl,1,2,55,0
+Model 08,Journalists,AIControl,1,3,16,0
+Model 08,Journalists,AIControl,2,1,12,0
+Model 08,Journalists,AIControl,2,2,123,0
+Model 08,Journalists,AIControl,2,3,53,0
+Model 08,Journalists,AIControl,3,1,22,0
+Model 08,Journalists,AIControl,3,2,384,0
+Model 08,Journalists,AIControl,3,3,126,0
+Model 08,Journalists,AIControl,4,1,32,0
+Model 08,Journalists,AIControl,4,2,697,0
+Model 08,Journalists,AIControl,4,3,147,0
+Model 08,Journalists,AIControl,5,1,8,1
+Model 08,Journalists,AIControl,5,2,223,0
+Model 08,Journalists,AIControl,5,3,58,0
+Model 09,Musicians,Age,1,1,18,0
+Model 09,Musicians,Age,1,2,135,0
+Model 09,Musicians,Age,1,3,136,0
+Model 09,Musicians,Age,2,1,43,0
+Model 09,Musicians,Age,2,2,420,0
+Model 09,Musicians,Age,2,3,243,0
+Model 09,Musicians,Age,3,1,19,0
+Model 09,Musicians,Age,3,2,306,0
+Model 09,Musicians,Age,3,3,185,0
+Model 09,Musicians,Age,4,1,15,0
+Model 09,Musicians,Age,4,2,277,0
+Model 09,Musicians,Age,4,3,159,0
+Model 09,Musicians,Gender,1,1,54,0
+Model 09,Musicians,Gender,1,2,600,0
+Model 09,Musicians,Gender,1,3,384,0
+Model 09,Musicians,Gender,2,1,41,0
+Model 09,Musicians,Gender,2,2,538,0
+Model 09,Musicians,Gender,2,3,339,0
+Model 09,Musicians,Education,1,1,40,0
+Model 09,Musicians,Education,1,2,512,0
+Model 09,Musicians,Education,1,3,337,0
+Model 09,Musicians,Education,2,1,23,0
+Model 09,Musicians,Education,2,2,346,0
+Model 09,Musicians,Education,2,3,203,0
+Model 09,Musicians,Education,3,1,32,0
+Model 09,Musicians,Education,3,2,280,0
+Model 09,Musicians,Education,3,3,183,0
+Model 09,Musicians,Income,1,1,37,0
+Model 09,Musicians,Income,1,2,273,0
+Model 09,Musicians,Income,1,3,195,0
+Model 09,Musicians,Income,2,1,43,0
+Model 09,Musicians,Income,2,2,592,0
+Model 09,Musicians,Income,2,3,353,0
+Model 09,Musicians,Income,3,1,15,0
+Model 09,Musicians,Income,3,2,273,0
+Model 09,Musicians,Income,3,3,175,0
+Model 09,Musicians,Race,1,1,36,0
+Model 09,Musicians,Race,1,2,680,0
+Model 09,Musicians,Race,1,3,426,0
+Model 09,Musicians,Race,2,1,17,0
+Model 09,Musicians,Race,2,2,116,0
+Model 09,Musicians,Race,2,3,89,0
+Model 09,Musicians,Race,3,1,17,0
+Model 09,Musicians,Race,3,2,170,0
+Model 09,Musicians,Race,3,3,107,0
+Model 09,Musicians,Race,4,1,7,1
+Model 09,Musicians,Race,4,2,46,0
+Model 09,Musicians,Race,4,3,25,0
+Model 09,Musicians,Race,5,1,18,0
+Model 09,Musicians,Race,5,2,126,0
+Model 09,Musicians,Race,5,3,76,0
+Model 09,Musicians,Ideology,1,1,11,0
+Model 09,Musicians,Ideology,1,2,113,0
+Model 09,Musicians,Ideology,1,3,65,0
+Model 09,Musicians,Ideology,2,1,17,0
+Model 09,Musicians,Ideology,2,2,304,0
+Model 09,Musicians,Ideology,2,3,168,0
+Model 09,Musicians,Ideology,3,1,39,0
+Model 09,Musicians,Ideology,3,2,435,0
+Model 09,Musicians,Ideology,3,3,291,0
+Model 09,Musicians,Ideology,4,1,23,0
+Model 09,Musicians,Ideology,4,2,196,0
+Model 09,Musicians,Ideology,4,3,145,0
+Model 09,Musicians,Ideology,5,1,5,1
+Model 09,Musicians,Ideology,5,2,90,0
+Model 09,Musicians,Ideology,5,3,54,0
+Model 09,Musicians,Party,1,1,42,0
+Model 09,Musicians,Party,1,2,565,0
+Model 09,Musicians,Party,1,3,313,0
+Model 09,Musicians,Party,2,1,53,0
+Model 09,Musicians,Party,2,2,573,0
+Model 09,Musicians,Party,2,3,410,0
+Model 09,Musicians,AIHeard,1,1,50,0
+Model 09,Musicians,AIHeard,1,2,562,0
+Model 09,Musicians,AIHeard,1,3,355,0
+Model 09,Musicians,AIHeard,2,1,39,0
+Model 09,Musicians,AIHeard,2,2,560,0
+Model 09,Musicians,AIHeard,2,3,350,0
+Model 09,Musicians,AIHeard,3,1,6,1
+Model 09,Musicians,AIHeard,3,2,16,0
+Model 09,Musicians,AIHeard,3,3,18,0
+Model 09,Musicians,Concern,1,1,29,0
+Model 09,Musicians,Concern,1,2,85,0
+Model 09,Musicians,Concern,1,3,117,0
+Model 09,Musicians,Concern,2,1,23,0
+Model 09,Musicians,Concern,2,2,645,0
+Model 09,Musicians,Concern,2,3,297,0
+Model 09,Musicians,Concern,3,1,43,0
+Model 09,Musicians,Concern,3,2,408,0
+Model 09,Musicians,Concern,3,3,309,0
+Model 09,Musicians,AIUse,1,1,7,1
+Model 09,Musicians,AIUse,1,2,64,0
+Model 09,Musicians,AIUse,1,3,31,0
+Model 09,Musicians,AIUse,2,1,26,0
+Model 09,Musicians,AIUse,2,2,325,0
+Model 09,Musicians,AIUse,2,3,202,0
+Model 09,Musicians,AIUse,3,1,17,0
+Model 09,Musicians,AIUse,3,2,147,0
+Model 09,Musicians,AIUse,3,3,86,0
+Model 09,Musicians,AIUse,4,1,15,0
+Model 09,Musicians,AIUse,4,2,202,0
+Model 09,Musicians,AIUse,4,3,150,0
+Model 09,Musicians,AIUse,5,1,30,0
+Model 09,Musicians,AIUse,5,2,400,0
+Model 09,Musicians,AIUse,5,3,254,0
+Model 09,Musicians,AIControl,1,1,17,0
+Model 09,Musicians,AIControl,1,2,36,0
+Model 09,Musicians,AIControl,1,3,33,0
+Model 09,Musicians,AIControl,2,1,13,0
+Model 09,Musicians,AIControl,2,2,83,0
+Model 09,Musicians,AIControl,2,3,97,0
+Model 09,Musicians,AIControl,3,1,19,0
+Model 09,Musicians,AIControl,3,2,284,0
+Model 09,Musicians,AIControl,3,3,218,0
+Model 09,Musicians,AIControl,4,1,34,0
+Model 09,Musicians,AIControl,4,2,536,0
+Model 09,Musicians,AIControl,4,3,301,0
+Model 09,Musicians,AIControl,5,1,12,0
+Model 09,Musicians,AIControl,5,2,199,0
+Model 09,Musicians,AIControl,5,3,74,0

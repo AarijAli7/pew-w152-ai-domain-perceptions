@@ -1,0 +1,62 @@
+Panel,Domain_Outcome,Model_N,Outcome_Contrast,Predictor_Comparison,aROR_95CI,p_Value
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,Age 50–64 vs 18–29,1.49 (1.16–1.92),.002
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,Age ≥65 vs 18–29,2.39 (1.82–3.15),<.001
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,Woman vs Man,0.47 (0.40–0.56),<.001
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,More excited vs equally concerned/excited,1.53 (1.16–2.01),.003
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,More concerned vs equally concerned/excited,0.41 (0.34–0.49),<.001
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,AI interaction: several times/week vs less often,1.47 (1.16–1.85),.001
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,AI interaction: about once/day vs less often,1.56 (1.20–2.03),<.001
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,AI interaction: several times/day vs less often,1.57 (1.26–1.95),<.001
+Panel A. Human-AI capability,Medical diagnosis,3643,AI better vs AI worse,AI interaction: almost constantly vs less often,1.50 (1.00–2.24),.048
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,College graduate+ vs high school or less,0.76 (0.60–0.96),.023
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,Black non-Hispanic vs White non-Hispanic,1.79 (1.34–2.39),<.001
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,Hispanic vs White non-Hispanic,1.97 (1.54–2.52),<.001
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,Asian non-Hispanic vs White non-Hispanic,2.19 (1.56–3.06),<.001
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,Very liberal vs Moderate,0.37 (0.25–0.54),<.001
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,Democrat/Lean Democrat vs Republican/Lean Republican,0.66 (0.53–0.82),<.001
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,More excited vs equally concerned/excited,2.02 (1.54–2.66),<.001
+Panel A. Human-AI capability,News story writing,3907,AI better vs AI worse,More concerned vs equally concerned/excited,0.46 (0.38–0.55),<.001
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,Age 30–49 vs 18–29,1.50 (1.15–1.95),.002
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,Age 50–64 vs 18–29,1.86 (1.39–2.49),<.001
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,Age ≥65 vs 18–29,2.31 (1.68–3.17),<.001
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,Woman vs Man,1.28 (1.06–1.55),.011
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,College graduate+ vs high school or less,0.56 (0.43–0.72),<.001
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,Black non-Hispanic vs White non-Hispanic,2.10 (1.54–2.88),<.001
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,Hispanic vs White non-Hispanic,1.96 (1.50–2.54),<.001
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,Asian non-Hispanic vs White non-Hispanic,2.22 (1.56–3.16),<.001
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,More excited vs equally concerned/excited,1.52 (1.13–2.03),.005
+Panel A. Human-AI capability,Song writing,3728,AI better vs AI worse,More concerned vs equally concerned/excited,0.69 (0.56–0.85),<.001
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,Age 50–64 vs 18–29,2.76 (1.46–5.21),.002
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,Age ≥65 vs 18–29,3.89 (1.98–7.67),<.001
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,Woman vs Man,0.42 (0.28–0.64),<.001
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,More concerned vs equally concerned/excited,0.08 (0.04–0.13),<.001
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,AI interaction: several times/week vs less often,3.38 (1.73–6.58),<.001
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,AI interaction: about once/day vs less often,2.67 (1.38–5.16),.003
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,AI interaction: several times/day vs less often,2.75 (1.60–4.73),<.001
+Panel B. Anticipated future impact,Medical care,2039,Very positive vs Very negative,AI interaction: almost constantly vs less often,3.92 (1.54–9.97),.004
+Panel B. Anticipated future impact,News people get,2060,Very positive vs Very negative,More excited vs equally concerned/excited,7.58 (3.10–18.56),<.001
+Panel B. Anticipated future impact,News people get,2060,Somewhat positive vs Very negative,More excited vs equally concerned/excited,5.55 (2.98–10.35),<.001
+Panel B. Anticipated future impact,News people get,2060,Very positive vs Very negative,More concerned vs equally concerned/excited,0.14 (0.06–0.33),<.001
+Panel B. Anticipated future impact,News people get,2060,Somewhat positive vs Very negative,More concerned vs equally concerned/excited,0.19 (0.12–0.29),<.001
+Panel B. Anticipated future impact,News people get,2060,Very positive vs Very negative,Black non-Hispanic vs White non-Hispanic,7.32 (2.79–19.19),<.001
+Panel B. Anticipated future impact,News people get,2060,Very positive vs Very negative,Hispanic vs White non-Hispanic,2.58 (1.02–6.48),.044
+Panel B. Anticipated future impact,News people get,2060,Somewhat positive vs Very negative,AI control: Quite a bit vs none,13.20 (5.51–31.62),<.001
+Panel B. Anticipated future impact,Arts and entertainment,2044,Very positive vs Very negative,Age 30–49 vs 18–29,2.18 (1.21–3.94),.010
+Panel B. Anticipated future impact,Arts and entertainment,2044,Very positive vs Very negative,Age 50–64 vs 18–29,2.85 (1.39–5.86),.004
+Panel B. Anticipated future impact,Arts and entertainment,2044,Very positive vs Very negative,Age ≥65 vs 18–29,3.91 (1.73–8.85),.001
+Panel B. Anticipated future impact,Arts and entertainment,2044,Very positive vs Very negative,More excited vs equally concerned/excited,8.87 (4.05–19.46),<.001
+Panel B. Anticipated future impact,Arts and entertainment,2044,Very positive vs Very negative,More concerned vs equally concerned/excited,0.10 (0.06–0.18),<.001
+Panel B. Anticipated future impact,Arts and entertainment,2044,Very positive vs Very negative,Very liberal vs Moderate,0.33 (0.14–0.80),.014
+Panel B. Anticipated future impact,Arts and entertainment,2044,Somewhat positive vs Very negative,Very liberal vs Moderate,0.26 (0.13–0.51),<.001
+Panel C. Anticipated employment impact,Medical doctors,1957,More jobs vs Fewer jobs,More excited vs equally concerned/excited,2.61 (1.53–4.43),<.001
+Panel C. Anticipated employment impact,Medical doctors,1957,More jobs vs Fewer jobs,More concerned vs equally concerned/excited,0.36 (0.24–0.54),<.001
+Panel C. Anticipated employment impact,Medical doctors,1957,Little/no difference vs Fewer jobs,More excited vs equally concerned/excited,0.94 (0.62–1.43),.780
+Panel C. Anticipated employment impact,Medical doctors,1957,Little/no difference vs Fewer jobs,More concerned vs equally concerned/excited,0.46 (0.37–0.59),<.001
+Panel C. Anticipated employment impact,Journalists,1971,More jobs vs Fewer jobs,More excited vs equally concerned/excited,2.24 (1.25–4.05),.007
+Panel C. Anticipated employment impact,Journalists,1971,More jobs vs Fewer jobs,More concerned vs equally concerned/excited,0.39 (0.24–0.66),<.001
+Panel C. Anticipated employment impact,Journalists,1971,Little/no difference vs Fewer jobs,More excited vs equally concerned/excited,2.13 (1.48–3.08),<.001
+Panel C. Anticipated employment impact,Journalists,1971,Little/no difference vs Fewer jobs,More concerned vs equally concerned/excited,0.53 (0.40–0.69),<.001
+Panel C. Anticipated employment impact,Musicians,1956,More jobs vs Fewer jobs,More excited vs equally concerned/excited,2.10 (1.17–3.75),.013
+Panel C. Anticipated employment impact,Musicians,1956,More jobs vs Fewer jobs,More concerned vs equally concerned/excited,0.29 (0.17–0.49),<.001
+Panel C. Anticipated employment impact,Musicians,1956,Little/no difference vs Fewer jobs,More excited vs equally concerned/excited,1.62 (1.14–2.30),.007
+Panel C. Anticipated employment impact,Musicians,1956,Little/no difference vs Fewer jobs,More concerned vs equally concerned/excited,0.73 (0.58–0.91),.005

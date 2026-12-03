@@ -1,0 +1,10 @@
+Model,Domain,Outcome_Family,Outcome,Outcome_Variable,Model_N,Excluded_N
+Model 01,Health / Medicine,Human-AI capability,Medical diagnosis,HUMANVAI_a_W152,3667,1743
+Model 02,News / Journalism,Human-AI capability,News story writing,HUMANVAI_b_W152,3931,1479
+Model 03,Arts / Creative,Human-AI capability,Song writing,HUMANVAI_d_W152,3752,1658
+Model 04,Health / Medicine,Future impact,Medical care,AIFUTRIMPCT_a_W152,2049,3361
+Model 05,News / Journalism,Future impact,News people get,AIFUTRIMPCT_j_W152,2074,3336
+Model 06,Arts / Creative,Future impact,Arts and entertainment,AIFUTRIMPCT_f_W152,2059,3351
+Model 07,Health / Medicine,Employment impact,Medical doctors,AIJOBIMPCT_e_W152,1965,3445
+Model 08,News / Journalism,Employment impact,Journalists,AIJOBIMPCT_g_W152,1985,3425
+Model 09,Arts / Creative,Employment impact,Musicians,AIJOBIMPCT_i_W152,1968,3442
